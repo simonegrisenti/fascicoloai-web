@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FascicoloAI Avvocato — Scrivania Digitale &amp; IA per la Difesa Penale</title>
+  <meta name="description" content="FascicoloAI Avvocato: versione Mobile Android con Scanner A4 e OCR offline, versione Desktop Standalone Windows e versione Future con 3 modalità IA (Cloud, Locale Offline, Studio Server).">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
+  <link rel="icon" type="image/png" href="assets/branding/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="nav-brand" aria-label="FascicoloAI Home">
+      <img src="assets/branding/FascicoloAI_Scritta_Logo_Scuro.png" alt="FascicoloAI Avvocato">
+    </a>
+    <button id="menuToggle" class="menu-toggle" type="button" aria-label="Apri menu">☰</button>
+    <nav id="navLinks" class="nav-links">
+      <a href="#versioni">Le 3 Versioni</a>
+      <a href="#modalita">3 Modalità IA</a>
+      <a href="#confronto">Scheda Tecnica</a>
+      <a href="#strumenti">Strumenti</a>
+      <a href="#sicurezza">Sicurezza</a>
+      <a href="#configuratore" class="nav-cta">Scegli versione</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-eyebrow">Ecosistema Difensivo Cifrato · Desktop &amp; Mobile</div>
+        <div class="hero-logo-banner">
+          <img src="assets/branding/FascicoloAI_Scritta_Logo_Scuro.png" alt="FascicoloAI Avvocato">
+        </div>
+        <h1>L'Intelligenza Artificiale per l'analisi del fascicolo, con la privacy sotto il tuo totale controllo.</h1>
+        <p class="hero-lead">
+          Tre soluzioni progettate attorno al lavoro reale dell'avvocato penalista: acquisizione rapida in cancelleria su <strong>Android</strong>, scrivania <strong>Desktop Standalone</strong> pronta all'uso e architettura evoluta <strong>Future a 3 Modalità IA</strong> (Cloud, 100% Offline su PC, o Studio Server On-Premise).
+        </p>
+        <div class="hero-actions">
+          <a href="#versioni" class="btn btn-gold">Esplora le 3 versioni</a>
+          <a href="#confronto" class="btn btn-outline-light">Confronto tecnico</a>
+        </div>
+        <div class="hero-pills">
+          <span class="hero-pill">🔐 Vault AES-256-GCM</span>
+          <span class="hero-pill">📑 RAG locale + fonti [Sxxx]</span>
+          <span class="hero-pill">📄 Scanner A4 &amp; OCR offline</span>
+          <span class="hero-pill">☁️ Casella E2E PC ↔ Mobile</span>
+        </div>
+      </div>
+
+      <aside class="hero-panel">
+        <div class="hero-panel-title">Le tre configurazioni disponibili</div>
+        <div class="edition-mini-list">
+          <a href="#card-android" class="edition-mini">
+            <div class="edition-mini-ico">📱</div>
+            <div>
+              <strong>1. Versione Mobile Android</strong>
+              <span>Scanner documenti A4 con autoscatto, OCR offline ML Kit, archivio cifrato in tasca e sync E2E col PC.</span>
+            </div>
+          </a>
+          <a href="#card-standalone" class="edition-mini">
+            <div class="edition-mini-ico">💻</div>
+            <div>
+              <strong>2. Versione Desktop Standalone (0.19)</strong>
+              <span>Installer Windows chiavi in mano con OCR Tesseract integrato, Tavolo della Difesa e Gateway protetto.</span>
+            </div>
+          </a>
+          <a href="#card-future" class="edition-mini">
+            <div class="edition-mini-ico">🔀</div>
+            <div>
+              <strong>3. Versione Future · 3 Modalità IA</strong>
+              <span>Scegli fascicolo per fascicolo: Cloud Gateway, IA Locale Embedded 100% Offline (GGUF) o Studio Server LAN/VPN.</span>
+            </div>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- LE 3 VERSIONI -->
+  <section id="versioni" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Architettura Modulare</span>
+        <h2>Tre versioni, un unico standard di rigore probatorio</h2>
+        <p>Puoi utilizzare ciascuna edizione in autonomia oppure abbinare Desktop e Smartphone Android tramite la Casella cifrata End-to-End.</p>
+      </div>
+
+      <div class="editions-grid">
+        <!-- ANDROID -->
+        <article id="card-android" class="edition-card">
+          <span class="edition-tag android">📱 Mobile · v0.19.2</span>
+          <h3>Versione Android</h3>
+          <p class="edition-sub">La scrivania portatile per l'udienza e la cancelleria, con acquisizione fotografica A4 di grado documentale.</p>
+          <ul class="spec-list">
+            <li><strong>Scanner documenti A4 nativo (ML Kit):</strong> mira automatica del foglio, autoscatto, correzione prospettica e rimozione ombre fino a 30 pagine.</li>
+            <li><strong>OCR offline on-device:</strong> motore Google ML Kit con ricostruzione geometrica delle righe, auto-orientamento e pre-elaborazione PNG lossless.</li>
+            <li><strong>Motore locale cifrato:</strong> backend Python Chaquopy con database SQLite, PDF e note cifrati <code>AES-256-GCM</code> nella memoria privata.</li>
+            <li><strong>Anteprima PDF in RAM:</strong> visualizzazione sicura degli atti originali tramite <code>PdfRenderer</code> senza file temporanei esposti.</li>
+            <li><strong>Casella E2E PC ↔ Mobile:</strong> invia e ricevi interi fascicoli cifrati con il PC di studio in un clic.</li>
+          </ul>
+          <div class="edition-meta">
+            <div><strong>Ideale per:</strong> acquisizione atti in cancelleria, consultazione in udienza, note rapide e sincronizzazione con lo studio.</div>
+            <div><strong>Requisiti:</strong> Smartphone/Tablet Android 7.0+ (<code>arm64-v8a</code>).</div>
+          </div>
+        </article>
+
+        <!-- STANDALONE -->
+        <article id="card-standalone" class="edition-card">
+          <span class="edition-tag standalone">💻 Desktop · v0.19</span>
+          <h3>Versione Standalone</h3>
+          <p class="edition-sub">Applicazione Windows pronta all'uso con installazione guidata, zero configurazioni tecniche e stabilità consolidata.</p>
+          <ul class="spec-list">
+            <li><strong>Installer Windows pronto (Setup.exe):</strong> pacchetto autonomo completo di motore PDF (<code>pypdfium2</code>) e OCR locale <code>Tesseract</code>.</li>
+            <li><strong>Tavolo della Difesa (10 analisi):</strong> imputazione, carico/discarico, testimoni, contraddizioni, lacune, stress test accusa, domande assistito.</li>
+            <li><strong>RAG locale con Evidence Snippet:</strong> i PDF non vengono mai inviati per intero; ogni risposta è verificata sulle citazioni <code>[Sxxx]</code>.</li>
+            <li><strong>Backup portatili cifrati:</strong> esportazione per singolo fascicolo (<code>.fascicoloai</code>) o archivio completo (<code>.fascicoloai-backup</code>).</li>
+            <li><strong>Pronta per il lavoro ibrido:</strong> compatibile con Gateway cifrato, OCR Azure su richiesta e Casella E2E con l'app Android.</li>
+          </ul>
+          <div class="edition-meta">
+            <div><strong>Ideale per:</strong> avvocati che desiderano uno strumento Windows stabile, immediato e leggero su qualsiasi PC.</div>
+            <div><strong>Requisiti:</strong> Windows 10/11 64-bit, nessuna GPU richiesta.</div>
+          </div>
+        </article>
+
+        <!-- FUTURE 3 MODALITA -->
+        <article id="card-future" class="edition-card featured">
+          <span class="edition-ribbon">Massima flessibilità</span>
+          <span class="edition-tag future">🔀 Future · 3 Modalità IA</span>
+          <h3>Versione 3 Opzioni IA</h3>
+          <p class="edition-sub">Un unico client evoluto che permette di cambiare motore IA in qualsiasi momento in base alla sensibilità del fascicolo.</p>
+          <ul class="spec-list">
+            <li><strong>Modalità 1 · Cloud Gateway:</strong> massima capacità redazionale e analisi multi-lotto con controllo licenza e consenso esplicito.</li>
+            <li><strong>Modalità 2 · IA Locale Offline:</strong> <code>llama.cpp</code> integrato con modelli GGUF compatti (<code>LFM2.5 2.6B</code>, <code>Qwen3 4B</code>, <code>Granite 4.0 H-Tiny</code>) — zero byte in uscita.</li>
+            <li><strong>Modalità 3 · Studio Server On-Premise:</strong> collega più PC e smartphone a un server IA interno in LAN/VPN (<code>llama-server</code>, Ollama, vLLM).</li>
+            <li><strong>Importazione GGUF &amp; OCR potenziato:</strong> gestore modelli locali integrato e importazione foto con deskew e normalizzazione scanner.</li>
+            <li><strong>Interfaccia organizzata in 3 hub:</strong> accesso diretto a <em>Impostazioni AI</em>, <em>Impostazioni &amp; E2E</em> e selettore <em>Modalità</em>.</li>
+          </ul>
+          <div class="edition-meta">
+            <div><strong>Ideale per:</strong> studi legali esigenti su riservatezza assoluta, fascicoli sensibili offline o infrastruttura di studio dedicata.</div>
+            <div><strong>Requisiti:</strong> Windows 10/11 64-bit; 8–16 GB RAM per Modalità 2 offline (GPU consigliata per modelli &gt;4B).</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROFONDIMENTO 3 MODALITA IA -->
+  <section id="modalita" class="section section-dark">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Esclusiva FascicoloAI Future</span>
+        <h2>Come funzionano le 3 Modalità Operative IA</h2>
+        <p>Seleziona una modalità per osservare dove avviene l'elaborazione, quale traffico lascia il dispositivo e quale hardware è necessario.</p>
+      </div>
+
+      <div class="modes-tabs" role="tablist" aria-label="Selettore modalità IA">
+        <button type="button" class="mode-tab" data-mode="cloud">1. Cloud Gateway</button>
+        <button type="button" class="mode-tab active" data-mode="local">2. IA Locale Offline (GGUF)</button>
+        <button type="button" class="mode-tab" data-mode="studio">3. Studio Server On-Premise</button>
+      </div>
+
+      <div id="modeDetail" class="mode-detail-card" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- TABELLA COMPARATIVA TECNICA -->
+  <section id="confronto" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Specifiche Tecniche</span>
+        <h2>Confronto dettagliato tra le tre versioni</h2>
+        <p>Tutte le edizioni condividono il medesimo vault cifrato, la logica RAG verificabile e la piena interoperabilità dei fascicoli.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="cmp-table">
+          <thead>
+            <tr>
+              <th>Caratteristica tecnica</th>
+              <th>📱 Mobile Android<br><small style="color:#d7cebe;font-weight:400">v0.19.2-mobile</small></th>
+              <th>💻 Desktop Standalone<br><small style="color:#d7cebe;font-weight:400">v0.19 Windows</small></th>
+              <th>🔀 Future · 3 Opzioni<br><small style="color:#e5d2b0;font-weight:400">0.20-DEV Modulare</small></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Piattaforma &amp; distribuzione</td>
+              <td>APK Android nativo (Kotlin + WebView locale + Chaquopy Python 3.12)</td>
+              <td>Windows 64-bit — Installer <code>Setup.exe</code> &amp; cartella standalone</td>
+              <td>Windows 64-bit — Client modulare con runtime <code>llama.cpp</code> integrato</td>
+            </tr>
+            <tr>
+              <td>Cifratura archivio a riposo</td>
+              <td><span class="pill-yes">AES-256-GCM</span> + PBKDF2-HMAC-SHA256 in memoria privata</td>
+              <td><span class="pill-yes">AES-256-GCM</span> + PBKDF2-HMAC-SHA256 + blocco anti-bruteforce</td>
+              <td><span class="pill-yes">AES-256-GCM</span> + cartella dati isolata <code>FascicoloAI_Future</code></td>
+            </tr>
+            <tr>
+              <td>Acquisizione &amp; OCR documenti</td>
+              <td><strong>Scanner A4 ML Kit</strong> (autoscatto + raddrizza) + OCR offline ML Kit + split 2-bande PNG</td>
+              <td><code>pypdf</code> + <code>pypdfium2</code> + <strong>Tesseract OCR</strong> locale + Azure OCR opzionale</td>
+              <td><code>pypdf</code> + <strong>Tesseract OCR</strong> + importazione foto con deskew/flat-field + Azure opzionale</td>
+            </tr>
+            <tr>
+              <td>Modalità IA supportate</td>
+              <td>Cloud Gateway / Studio Server + analisi locale deterministica</td>
+              <td>Cloud Gateway + analisi locale deterministica</td>
+              <td><span class="pill-gold">Tutte e 3</span> Cloud Gateway · <strong>IA Locale Offline (GGUF)</strong> · Studio Server LAN/VPN</td>
+            </tr>
+            <tr>
+              <td>Modelli IA Offline sul PC</td>
+              <td>— (usa il Gateway o Studio Server in LAN/VPN)</td>
+              <td>— (usa il Gateway o analisi locale)</td>
+              <td><span class="pill-yes">Integrato</span> Catalogo 1-clic (LFM2.5 2.6B, Qwen3 4B, Granite 4.0) + import <code>.gguf</code></td>
+            </tr>
+            <tr>
+              <td>RAG locale &amp; Verifica Fonti</td>
+              <td>Indicizzazione per pagina, citazioni <code>[Sxxx]</code>, Evidence Snippet, Name Gate</td>
+              <td>Indicizzazione per pagina, citazioni <code>[Sxxx]</code>, Evidence Snippet, Name Gate</td>
+              <td>Stesso motore verificabile + profilo RAG compatto ottimizzato per IA locale su CPU</td>
+            </tr>
+            <tr>
+              <td>Strumenti difensivi</td>
+              <td>Tavolo Difesa (10), Scheda Persona, Timeline, Comparatore, Post-it, Checklist</td>
+              <td>Tavolo Difesa (10), Scheda Persona, Timeline, Comparatore, Post-it, Checklist</td>
+              <td>Tavolo Difesa (10), Scheda Persona, Timeline, Comparatore, Post-it, Checklist</td>
+            </tr>
+            <tr>
+              <td>Sincronizzazione PC ↔ Mobile</td>
+              <td><span class="pill-yes">Casella E2E</span> cifrata lato client (passphrase + SHA-256 + TTL)</td>
+              <td><span class="pill-yes">Casella E2E</span> + Backup cifrati <code>.fascicoloai</code> / <code>.fascicoloai-backup</code></td>
+              <td><span class="pill-yes">Casella E2E</span> + Backup cifrati + supporto <code>gateway_future</code> on-premise</td>
+            </tr>
+            <tr>
+              <td>Requisiti hardware minimi</td>
+              <td>Android 7.0+ (API 24+), <code>arm64-v8a</code>, fotocamera per scanner A4</td>
+              <td>Qualsiasi PC Windows 10/11 64-bit, 4+ GB RAM</td>
+              <td>Windows 10/11 64-bit; 8–16 GB RAM per IA offline (CPU moderna o GPU NVIDIA/AMD)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRUMENTI DIFENSIVI -->
+  <section id="strumenti" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Scrivania del Difensore</span>
+        <h2>Dalla fotografia dell'atto alla strategia processuale</h2>
+        <p>Ogni funzione è progettata per distinguere fatti documentati, dichiarazioni e inferenze, mantenendo il pieno controllo dell'avvocato.</p>
+      </div>
+
+      <div class="tools-grid">
+        <div class="tool-card">
+          <div class="tool-ico">⚖️</div>
+          <h3>Tavolo della Difesa (10 Analisi)</h3>
+          <p>Analisi dell'imputazione, elementi a carico e a discarico, mappa testimoni, contraddizioni, lacune investigative, stress test dell'accusa, domande per l'assistito e quadro difensivo.</p>
+        </div>
+        <div class="tool-card gold-top">
+          <div class="tool-ico">👤</div>
+          <h3>Scheda Persona &amp; Name Gate</h3>
+          <p>Isola esclusivamente le pagine in cui il nominativo compare letteralmente, separando ciò che il soggetto dichiara da ciò che viene riferito su di lui, senza giudizi di credibilità.</p>
+        </div>
+        <div class="tool-card green-top">
+          <div class="tool-ico">🗓️</div>
+          <h3>Timeline &amp; Comparatore</h3>
+          <p>Distingue la data del fatto storico dalla data di redazione dell'atto, aggrega più fonti sullo stesso evento e confronta due o più verbali evidenziando divergenze puntuali.</p>
+        </div>
+        <div class="tool-card green-top">
+          <div class="tool-ico">📄</div>
+          <h3>Scanner A4 &amp; OCR Intelligente</h3>
+          <p>Su Android, scanner ML Kit con mira del foglio, autoscatto e raddrizzamento automatico; su PC, pipeline Tesseract con correzione inclinazione, rimozione ombre e PDF multi-pagina.</p>
+        </div>
+        <div class="tool-card">
+          <div class="tool-ico">📝</div>
+          <h3>Post-it Cromatici &amp; Checklist</h3>
+          <p>Annotazioni del difensore per colore (criticità, a favore, questione giuridica, colloquio assistito) sempre separate dagli atti e dagli output IA, collegate a documento e pagina.</p>
+        </div>
+        <div class="tool-card gold-top">
+          <div class="tool-ico">🔄</div>
+          <h3>Casella E2E PC ↔ Mobile</h3>
+          <p>Fotografi un verbale in cancelleria con lo smartphone e lo ritrovi subito sul PC di studio (o viceversa) tramite pacchetto cifrato end-to-end verificato con SHA-256.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SICUREZZA & PRIVACY -->
+  <section id="sicurezza" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Privacy by Design</span>
+        <h2>Sicurezza tecnica pensata per il segreto professionale</h2>
+        <p>Nessun compromesso sull'archiviazione locale, sulla tracciabilità delle citazioni e sul perimetro dei dati.</p>
+      </div>
+
+      <div class="security-grid">
+        <div class="sec-card">
+          <h3>🔐 Vault locale AES-256-GCM</h3>
+          <p>Database SQLite, atti caricati, PDF generati da fotocamera e configurazioni sono cifrati a riposo con chiave derivata via <code>PBKDF2-HMAC-SHA256</code>. L'accesso è protetto da autenticazione locale multi-utente, token CSRF e blocco anti-bruteforce.</p>
+        </div>
+        <div class="sec-card">
+          <h3>📑 Zero invio integrale dei PDF</h3>
+          <p>Anche in modalità Cloud, i documenti originali non lasciano mai il dispositivo in blocco: il client indicizza localmente per pagina e seleziona solo i segmenti strettamente pertinenti, richiedendo un consenso esplicito nelle impostazioni.</p>
+        </div>
+        <div class="sec-card">
+          <h3>🎯 Verifica locale delle citazioni [Sxxx]</h3>
+          <p>Ogni riferimento generato dall'IA viene controllato localmente tramite <em>Name Gate</em> e <em>Citation Pruning</em>: citazioni non autorizzate vengono neutralizzate e a piè di pagina compaiono gli <em>Evidence Snippet</em> estratti direttamente dagli atti.</p>
+        </div>
+        <div class="sec-card">
+          <h3>☁️ Scambio E2E a conoscenza zero</h3>
+          <p>La Casella PC ↔ Mobile cifra l'intero pacchetto sul dispositivo del mittente con passphrase condivisa e checksum <code>SHA-256</code>: il Gateway conserva solo blob opachi a scadenza automatica (TTL) e non può mai leggerne il contenuto.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFIGURATORE INTERATTIVO -->
+  <section id="configuratore" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Guida alla Scelta</span>
+        <h2>Quale configurazione si adatta meglio al tuo studio?</h2>
+        <p>Rispondi a tre domande rapide per individuare la combinazione ideale tra Mobile, Standalone e Future.</p>
+      </div>
+
+      <div class="advisor-box">
+        <div>
+          <div class="advisor-q">
+            <label>1. Qual è il tuo contesto di lavoro?</label>
+            <div class="choice-row">
+              <button type="button" class="choice-btn active" data-group="context" data-val="solo">Avvocato individuale</button>
+              <button type="button" class="choice-btn" data-group="context" data-val="studio">Studio associato / team</button>
+            </div>
+          </div>
+
+          <div class="advisor-q">
+            <label>2. Quale livello di autonomia e privacy sull'IA preferisci?</label>
+            <div class="choice-row">
+              <button type="button" class="choice-btn active" data-group="privacy" data-val="balanced">Massima velocità via Cloud Gateway</button>
+              <button type="button" class="choice-btn" data-group="privacy" data-val="offline">100% Offline su PC o Server di studio</button>
+            </div>
+          </div>
+
+          <div class="advisor-q" style="margin-bottom:0">
+            <label>3. Acquisisci atti o consulti fascicoli fuori studio (udienza / cancelleria)?</label>
+            <div class="choice-row">
+              <button type="button" class="choice-btn active" data-group="mobility" data-val="yes">Sì, lavoro tra PC e smartphone</button>
+              <button type="button" class="choice-btn" data-group="mobility" data-val="no">No, lavoro solo da PC</button>
+              <button type="button" class="choice-btn" data-group="mobility" data-val="only">Soprattutto da smartphone</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="advisorResult" class="advisor-result" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Domande Frequenti</span>
+        <h2>Chiarimenti tecnici e operativi</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button type="button" class="faq-btn">
+            Posso usare la versione Android e una versione PC insieme?
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-body">
+            Sì. Sia la versione <strong>Desktop Standalone 0.19</strong> sia <strong>FascicoloAI Future</strong> condividono il medesimo protocollo della <strong>Casella cifrata E2E</strong>: puoi scansionare gli atti in cancelleria con l'app Android, inviare il fascicolo cifrato in un clic e aprirlo subito sul PC (o portare in udienza sul telefono i fascicoli già preparati in studio).
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-btn">
+            Come funziona l'IA Locale Offline su un PC senza scheda video dedicata?
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-body">
+            In <strong>FascicoloAI Future (Modalità 2)</strong> il motore <code>llama.cpp</code> gira anche su sola CPU con modelli leggeri 4-bit come <code>LFM2.5-2.6B-Q4_0</code> o <code>Qwen3-4B</code>. Su PC d'ufficio privi di GPU i tempi di risposta sono leggermente più lunghi rispetto al Cloud, ma il sistema resta completamente utilizzabile offline per sintesi, estrazioni e domande sui fascicoli. Su workstation con GPU dedicata o tramite <em>Studio Server On-Premise</em> le risposte diventano quasi istantanee.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-btn">
+            L'OCR fotografico su Android funziona anche senza connessione Internet?
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-body">
+            Sì. Lo Scanner documenti A4 e il riconoscimento ottico dei caratteri (Google ML Kit on-device) operano direttamente sul telefono, insieme alla pre-elaborazione lossless e al riordino geometrico delle righe. Eventualmente, se configurato e autorizzato, è sempre disponibile anche la rilettura cloud con Azure Document Intelligence.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-btn">
+            FascicoloAI sostituisce la verifica dell'avvocato sugli atti?
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-body">
+            No. FascicoloAI è uno strumento di supporto all'organizzazione e all'analisi documentale. Ogni sintesi, cronologia, scheda persona o bozza prodotta da modelli locali o cloud va sempre verificata dal difensore sugli atti originali prima di qualsiasi utilizzo processuale.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/branding/FascicoloAI_Scritta_Logo_Scuro.png" alt="FascicoloAI Avvocato" class="footer-logo">
+        <p class="footer-note">
+          Ecosistema digitale per la difesa penale · Versione Android Mobile, Desktop Standalone 0.19 e Future 3 Modalità IA.
+        </p>
+      </div>
+      <div class="footer-disclaimer">
+        <strong>Avvertenza professionale:</strong> bozza dimostrativa del sito informativo di FascicoloAI. I contenuti tecnici riflettono l'architettura attuale dei client Desktop e Android (vault AES-256-GCM, RAG locale verificabile, OCR offline e Casella cifrata E2E). Ogni elaborazione assistita dall'IA richiede sempre il controllo diretto dell'avvocato sugli atti originali.
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>FascicoloAI Avvocato — Bozza Sito Web</span>
+      <span>Architettura Desktop · Android · On-Premise</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
