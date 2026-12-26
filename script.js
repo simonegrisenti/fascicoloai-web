@@ -7,25 +7,25 @@ const MODE_DATA = {
     hardware: "Qualsiasi PC Windows o smartphone Android",
     ideal: "Redazione complessa, analisi massive, massima velocità",
     steps: [
-      "1. Vault locale AES-256-GCM indicizza atti PDF e trascrizioni audio per pagina",
-      "2. RAG locale seleziona i frammenti pertinenti alla domanda difensiva",
-      "3. Invio cifrato dei soli estratti al Gateway (licenza + consenso esplicito)",
-      "4. Verifica locale citazioni [Sxxx] cliccabili su PDF/Audio + export Word (.docx)"
+      "1. Vault locale AES-256-GCM indicizza atti PDF, trascrizioni audio e codici Normattiva offline",
+      "2. RAG locale seleziona i frammenti pertinenti e il testo ufficiale delle norme citate",
+      "3. Invio cifrato dei soli estratti al Gateway (licenza + consenso) con indicatore animato Thinking IA",
+      "4. Verifica locale citazioni [Sxxx] cliccabili su PDF/Audio/Normattiva + export Word (.docx)"
     ],
     badge: "Massima capacità di ragionamento · Controllo licenza, scadenza e consenso esplicito"
   },
   local: {
-    title: "Modalità 2 · IA Locale Offline (GGUF + Whisper)",
-    desc: "Integrata nel client Windows Unificato v1.0.1: motore llama.cpp (llama-server.exe) con catalogo 1-clic per modelli GGUF compatti 4-bit (LiquidAI LFM2.5 2.6B, Qwen3 4B, Granite 4.0 H-Tiny) e Whisper Locale Offline (whisper.cpp) per le trascrizioni audio.",
+    title: "Modalità 2 · IA Locale Offline (GGUF + Whisper + Normattiva)",
+    desc: "Integrata nel client Windows Unificato v1.0.3: motore llama.cpp (llama-server.exe) con download 1-clic (e pulsante Interrompi download con pulizia .part), importazione nativa Sfoglia .gguf dal PC, Whisper Locale Offline e codici Normattiva Open Data in cache SQLite locale.",
     where: "Interamente su CPU / GPU del tuo PC",
     outbound: "ZERO byte su Internet (100% offline)",
     hardware: "PC Windows 8–16 GB RAM (CPU moderna o GPU)",
     ideal: "Fascicoli ultra-riservati, audio sensibili offline, zero costi API",
     steps: [
-      "1. Vault locale AES-256-GCM con OCR Tesseract e Whisper offline integrati",
-      "2. Profilo RAG compatto calibrato per risposta rapida su CPU/GPU",
-      "3. Elaborazione locale con llama-server.exe + modello .gguf sul PC",
-      "4. Output cifrato con citazioni cliccabili [Sxxx] ed export Word (.docx) offline"
+      "1. Vault locale AES-256-GCM con OCR Tesseract, Whisper e Normattiva Akoma Ntoso offline",
+      "2. Profilo RAG compatto arricchito dalle norme ufficiali in cache locale",
+      "3. Elaborazione locale con llama-server.exe + .gguf e indicatore animato Thinking IA",
+      "4. Output cifrato con citazioni cliccabili (PDF, Audio, Norme) ed export Word (.docx)"
     ],
     badge: "Privacy assoluta · Nessuna connessione, nessuna API key, zero dati fuori dal PC"
   },
@@ -37,9 +37,9 @@ const MODE_DATA = {
     hardware: "1 server GPU in studio; client leggeri su PC e Android",
     ideal: "Studi associati, team difensivi, prestazioni elevate in sede",
     steps: [
-      "1. Postazioni PC v1.0.1 e Android v1.0.2 interrogano il Gateway interno",
+      "1. Postazioni PC v1.0.3 e Android v1.0.2 interrogano il Gateway interno",
       "2. Il Gateway instrada su llama-server, Ollama o vLLM dello studio",
-      "3. Gestione licenze con scadenza, quote e aggiornamenti Ed25519 dal pannello Admin",
+      "3. Gestione licenze con scadenza, quote e aggiornamenti diretti Ed25519 dal pannello Admin",
       "4. Tutti i dati, audio e fascicoli restano entro il perimetro fisico dello Studio"
     ],
     badge: "Un solo hardware condiviso · Zero dipendenza da cloud esterni"
@@ -92,22 +92,22 @@ function updateAdvisor() {
 
   if (privacy === "offline" || context === "studio") {
     title = mobility === "yes"
-      ? "Desktop Unificato v1.0.1 + App Android versione mobile v1.0.2"
-      : "FascicoloAI Desktop Unificato (Windows v1.0.1)";
+      ? "Desktop Unificato v1.0.3 + App Android versione mobile v1.0.2"
+      : "FascicoloAI Desktop Unificato (Windows v1.0.3)";
     if (context === "studio") {
-      summary = "Per uno studio associato con più colleghi, il Client Desktop Unificato v1.0.1 collegato al Gateway v6.2 On-Premise unisce velocità da GPU dedicata, perimetro dati interno e aggiornamenti centralizzati Ed25519.";
+      summary = "Per uno studio associato con più colleghi, il Client Desktop Unificato v1.0.3 collegato al Gateway v6.2 On-Premise unisce velocità da GPU dedicata, Normattiva offline con multivigenza, perimetro dati interno e aggiornamenti diretti Ed25519.";
       bullets = [
         "Modalità 3 (Studio Server) in LAN/VPN per tutte le postazioni + licenze con scadenza",
-        "Trascrizione Audio Forense (Whisper), citazioni PDF/Audio cliccabili ed export Word (.docx)",
+        "Normattiva Open Data offline, Trascrizione Audio Forense (Whisper), citazioni cliccabili ed export Word (.docx)",
         mobility === "yes"
           ? "App Android versione mobile v1.0.2 con sblocco biometrico hardware, Scanner A4 e Casella E2E"
-          : "Possibilità di passare in 1 clic a IA Locale Offline (GGUF) o Cloud Gateway"
+          : "Possibilità di passare in 1 clic a IA Locale Offline (GGUF con Sfoglia/Interrompi) o Cloud Gateway"
       ];
     } else {
-      summary = "Se lavori su fascicoli che non devono mai toccare la rete, il Client Desktop Unificato v1.0.1 ti permette di elaborare documenti e audio interamente in locale (Modalità 2 Offline) e attivare il Cloud solo quando lo decidi tu.";
+      summary = "Se lavori su fascicoli che non devono mai toccare la rete, il Client Desktop Unificato v1.0.3 ti permette di elaborare documenti, audio e codici Normattiva interamente in locale (Modalità 2 Offline) e attivare il Cloud solo quando lo decidi tu.";
       bullets = [
-        "IA Locale llama.cpp (LFM2.5 2.6B / Qwen3 4B) + Whisper Locale Offline per audio forense",
-        "Citazioni cliccabili su PDF e audio, export Word (.docx) offline e zero costi API",
+        "IA Locale llama.cpp (Sfoglia/Importa .gguf + Interrompi download) + Whisper Offline + Normattiva Open Data offline",
+        "Citazioni cliccabili su PDF, audio e norme, indicatore Thinking IA, export Word (.docx) offline e zero costi API",
         mobility === "yes"
           ? "Abbinabile all'app Android v1.0.2 con biometria hardware e Scanner A4 offline in cancelleria"
           : "OCR locale Tesseract integrato e backup cifrati AES-256-GCM (.fascicoloai)"
@@ -123,12 +123,12 @@ function updateAdvisor() {
     ];
   } else {
     title = mobility === "yes"
-      ? "Desktop Unificato v1.0.1 + App Android versione mobile v1.0.2"
-      : "FascicoloAI Desktop Unificato (Windows v1.0.1)";
-    summary = "La configurazione completa e pronta all'uso: un unico installer Windows con Cloud Gateway, IA Locale Offline già inclusa, trascrizione audio Whisper, citazioni cliccabili ed export Word (.docx).";
+      ? "Desktop Unificato v1.0.3 + App Android versione mobile v1.0.2"
+      : "FascicoloAI Desktop Unificato (Windows v1.0.3)";
+    summary = "La configurazione completa e pronta all'uso: un unico installer Windows con Cloud Gateway, IA Locale Offline già inclusa, Normattiva Open Data con multivigenza, trascrizione audio Whisper, citazioni cliccabili ed export Word (.docx).";
     bullets = [
-      "Installer unico Windows con aggiornamenti automatici firmati Ed25519 e barra live",
-      "Tavolo della Difesa (10 analisi), Audio Forense Whisper, Timeline, Comparatore ed export .docx",
+      "Installer unico Windows con aggiornamenti diretti firmati Ed25519 (senza versioni intermedie) e barra live",
+      "Tavolo della Difesa (10 analisi), Normattiva offline, Audio Whisper, indicatore Thinking IA ed export .docx",
       mobility === "yes"
         ? "Sincronizzazione in 1 clic con Android v1.0.2 (sblocco biometrico + Scanner A4) via Casella E2E"
         : "Backup cifrati completi e per singolo fascicolo (.fascicoloai) + IA Locale Offline sempre pronta"
