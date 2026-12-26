@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FascicoloAI Avvocato — Scrivania Digitale &amp; IA per la Difesa Penale</title>
-  <meta name="description" content="FascicoloAI Avvocato: versione Mobile Android con Scanner A4 e OCR offline, versione Desktop Standalone Windows e versione Future con 3 modalità IA (Cloud, Locale Offline, Studio Server).">
+  <meta name="description" content="FascicoloAI Avvocato v1.0.1 Desktop Unificato (3 modalità IA, Trascrizione Audio Forense Whisper, citazioni cliccabili, export Word .docx, aggiornamenti Ed25519) e FascicoloAI versione mobile Android v1.0.2 (sblocco biometrico hardware, Scanner A4, OCR offline, Casella E2E).">
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
   <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
   <link rel="icon" type="image/png" href="assets/branding/favicon.png">
@@ -19,12 +19,12 @@
     </a>
     <button id="menuToggle" class="menu-toggle" type="button" aria-label="Apri menu">☰</button>
     <nav id="navLinks" class="nav-links">
-      <a href="#versioni">Le 3 Versioni</a>
+      <a href="#versioni">Ecosistema</a>
       <a href="#modalita">3 Modalità IA</a>
       <a href="#confronto">Scheda Tecnica</a>
       <a href="#strumenti">Strumenti</a>
       <a href="#sicurezza">Sicurezza</a>
-      <a href="#configuratore" class="nav-cta">Scegli versione</a>
+      <a href="#configuratore" class="nav-cta">Configuratore</a>
     </nav>
   </div>
 </header>
@@ -34,48 +34,49 @@
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <div class="hero-eyebrow">Ecosistema Difensivo Cifrato · Desktop &amp; Mobile</div>
+        <div class="hero-eyebrow">Ecosistema Difensivo Cifrato · Windows v1.0.1 &amp; Android v1.0.2</div>
         <div class="hero-logo-banner">
           <img src="assets/branding/FascicoloAI_Scritta_Logo_Scuro.png" alt="FascicoloAI Avvocato">
         </div>
         <h1>L'Intelligenza Artificiale per l'analisi del fascicolo, con la privacy sotto il tuo totale controllo.</h1>
         <p class="hero-lead">
-          Tre soluzioni progettate attorno al lavoro reale dell'avvocato penalista: acquisizione rapida in cancelleria su <strong>Android</strong>, scrivania <strong>Desktop Standalone</strong> pronta all'uso e architettura evoluta <strong>Future a 3 Modalità IA</strong> (Cloud, 100% Offline su PC, o Studio Server On-Premise).
+          Un unico <strong>Client Desktop Unificato Windows (v1.0.1)</strong> con 3 modalità IA, <strong>Trascrizione Audio Forense</strong>, citazioni PDF/Audio cliccabili ed export <code>.docx</code>, affiancato dall'app <strong>Android <em class="mobile-italic-inline">versione mobile</em> (v1.0.2)</strong> con sblocco biometrico hardware, Scanner A4 e sincronizzazione cifrata End-to-End.
         </p>
         <div class="hero-actions">
-          <a href="#versioni" class="btn btn-gold">Esplora le 3 versioni</a>
+          <a href="#versioni" class="btn btn-gold">Esplora l'ecosistema</a>
           <a href="#confronto" class="btn btn-outline-light">Confronto tecnico</a>
         </div>
         <div class="hero-pills">
           <span class="hero-pill">🔐 Vault AES-256-GCM</span>
-          <span class="hero-pill">📑 RAG locale + fonti [Sxxx]</span>
-          <span class="hero-pill">📄 Scanner A4 &amp; OCR offline</span>
-          <span class="hero-pill">☁️ Casella E2E PC ↔ Mobile</span>
+          <span class="hero-pill">👆 Sblocco Biometrico Android</span>
+          <span class="hero-pill">🎙️ Audio Forense Whisper</span>
+          <span class="hero-pill">🔗 Citazioni Cliccabili &amp; Word .docx</span>
+          <span class="hero-pill">🛡️ Aggiornamenti Ed25519</span>
         </div>
       </div>
 
       <aside class="hero-panel">
-        <div class="hero-panel-title">Le tre configurazioni disponibili</div>
+        <div class="hero-panel-title">Le tre componenti dell'ecosistema</div>
         <div class="edition-mini-list">
+          <a href="#card-desktop" class="edition-mini">
+            <div class="edition-mini-ico">💻</div>
+            <div>
+              <strong>1. Desktop Unificato Windows (v1.0.1)</strong>
+              <span>Un solo programma con 3 modalità IA (Cloud, 100% Offline GGUF, Studio Server), Audio Whisper, citazioni cliccabili, Word <code>.docx</code> e auto-updater Ed25519.</span>
+            </div>
+          </a>
           <a href="#card-android" class="edition-mini">
             <div class="edition-mini-ico">📱</div>
             <div>
-              <strong>1. Versione Mobile Android</strong>
-              <span>Scanner documenti A4 con autoscatto, OCR offline ML Kit, archivio cifrato in tasca e sync E2E col PC.</span>
+              <strong>2. App Android · <em class="mobile-italic-inline">versione mobile</em> (v1.0.2)</strong>
+              <span>Sblocco biometrico hardware (impronta/volto), Scanner A4 ML Kit, OCR offline, aggiornamenti OTA firmati e Casella E2E col PC.</span>
             </div>
           </a>
-          <a href="#card-standalone" class="edition-mini">
-            <div class="edition-mini-ico">💻</div>
+          <a href="#card-gateway" class="edition-mini">
+            <div class="edition-mini-ico">🛡️</div>
             <div>
-              <strong>2. Versione Desktop Standalone (0.19)</strong>
-              <span>Installer Windows chiavi in mano con OCR Tesseract integrato, Tavolo della Difesa e Gateway protetto.</span>
-            </div>
-          </a>
-          <a href="#card-future" class="edition-mini">
-            <div class="edition-mini-ico">🔀</div>
-            <div>
-              <strong>3. Versione Future · 3 Modalità IA</strong>
-              <span>Scegli fascicolo per fascicolo: Cloud Gateway, IA Locale Embedded 100% Offline (GGUF) o Studio Server LAN/VPN.</span>
+              <strong>3. Gateway &amp; Studio Server (v6.2)</strong>
+              <span>Distribuzione aggiornamenti Ed25519 Windows/Android, Casella E2E a conoscenza zero, gestione licenze con scadenza e trascrizione audio cloud o LAN.</span>
             </div>
           </a>
         </div>
@@ -83,68 +84,68 @@
     </div>
   </section>
 
-  <!-- LE 3 VERSIONI -->
+  <!-- ECOSISTEMA UNIFICATO -->
   <section id="versioni" class="section">
     <div class="container">
       <div class="section-head">
-        <span class="section-kicker">Architettura Modulare</span>
-        <h2>Tre versioni, un unico standard di rigore probatorio</h2>
-        <p>Puoi utilizzare ciascuna edizione in autonomia oppure abbinare Desktop e Smartphone Android tramite la Casella cifrata End-to-End.</p>
+        <span class="section-kicker">Architettura Unificata v1.0</span>
+        <h2>Un solo client Desktop, l'app mobile con biometria e il tuo Gateway</h2>
+        <p>Addio versioni separate: oggi un unico software Windows unisce semplicità chiavi in mano e tutte e 3 le modalità IA, dialogando in modo cifrato con lo smartphone Android.</p>
       </div>
 
       <div class="editions-grid">
-        <!-- ANDROID -->
+        <!-- ANDROID MOBILE -->
         <article id="card-android" class="edition-card">
-          <span class="edition-tag android">📱 Mobile · v0.19.2</span>
-          <h3>Versione Android</h3>
-          <p class="edition-sub">La scrivania portatile per l'udienza e la cancelleria, con acquisizione fotografica A4 di grado documentale.</p>
+          <span class="edition-tag android">📱 Android · v1.0.2</span>
+          <h3>FascicoloAI <span class="mobile-italic-title">versione mobile</span></h3>
+          <p class="edition-sub">La scrivania portatile per l'udienza e la cancelleria, protetta da biometria hardware e dotata di scanner A4 documentale.</p>
           <ul class="spec-list">
+            <li><strong>Sblocco biometrico hardware (impronta / volto):</strong> chiave del vault protetta nel chip sicuro <code>Android Keystore</code> (<code>BIOMETRIC_STRONG</code>), prompt automatico al login e blocco automatico dopo 2 minuti in background.</li>
             <li><strong>Scanner documenti A4 nativo (ML Kit):</strong> mira automatica del foglio, autoscatto, correzione prospettica e rimozione ombre fino a 30 pagine.</li>
-            <li><strong>OCR offline on-device:</strong> motore Google ML Kit con ricostruzione geometrica delle righe, auto-orientamento e pre-elaborazione PNG lossless.</li>
-            <li><strong>Motore locale cifrato:</strong> backend Python Chaquopy con database SQLite, PDF e note cifrati <code>AES-256-GCM</code> nella memoria privata.</li>
-            <li><strong>Anteprima PDF in RAM:</strong> visualizzazione sicura degli atti originali tramite <code>PdfRenderer</code> senza file temporanei esposti.</li>
+            <li><strong>OCR offline on-device:</strong> Google ML Kit con riordino geometrico delle righe, auto-orientamento e anteprima PDF sicura in RAM (<code>PdfRenderer</code>).</li>
+            <li><strong>Aggiornamenti OTA firmati Ed25519:</strong> verifica firma crittografica e SHA-256, barra di avanzamento live, backup cifrato automatico del DB e installazione in-place.</li>
             <li><strong>Casella E2E PC ↔ Mobile:</strong> invia e ricevi interi fascicoli cifrati con il PC di studio in un clic.</li>
           </ul>
           <div class="edition-meta">
-            <div><strong>Ideale per:</strong> acquisizione atti in cancelleria, consultazione in udienza, note rapide e sincronizzazione con lo studio.</div>
-            <div><strong>Requisiti:</strong> Smartphone/Tablet Android 7.0+ (<code>arm64-v8a</code>).</div>
+            <div><strong>Ideale per:</strong> acquisizione atti in cancelleria, consultazione sicura in udienza, note rapide e sincronizzazione con lo studio.</div>
+            <div><strong>Requisiti:</strong> Smartphone/Tablet Android 7.0+ (<code>arm64-v8a</code>); sensore biometrico opzionale per accesso rapido.</div>
           </div>
         </article>
 
-        <!-- STANDALONE -->
-        <article id="card-standalone" class="edition-card">
-          <span class="edition-tag standalone">💻 Desktop · v0.19</span>
-          <h3>Versione Standalone</h3>
-          <p class="edition-sub">Applicazione Windows pronta all'uso con installazione guidata, zero configurazioni tecniche e stabilità consolidata.</p>
+        <!-- DESKTOP UNIFICATO WINDOWS -->
+        <article id="card-desktop" class="edition-card featured">
+          <span class="edition-ribbon">Client Unificato</span>
+          <span class="edition-tag future">💻 Windows · v1.0.1</span>
+          <h3>FascicoloAI Desktop</h3>
+          <p class="edition-sub">Un unico installer Windows con tutte e 3 le modalità IA, trascrizione audio forense, citazioni cliccabili ed export Word.</p>
           <ul class="spec-list">
-            <li><strong>Installer Windows pronto (Setup.exe):</strong> pacchetto autonomo completo di motore PDF (<code>pypdfium2</code>) e OCR locale <code>Tesseract</code>.</li>
-            <li><strong>Tavolo della Difesa (10 analisi):</strong> imputazione, carico/discarico, testimoni, contraddizioni, lacune, stress test accusa, domande assistito.</li>
-            <li><strong>RAG locale con Evidence Snippet:</strong> i PDF non vengono mai inviati per intero; ogni risposta è verificata sulle citazioni <code>[Sxxx]</code>.</li>
-            <li><strong>Backup portatili cifrati:</strong> esportazione per singolo fascicolo (<code>.fascicoloai</code>) o archivio completo (<code>.fascicoloai-backup</code>).</li>
-            <li><strong>Pronta per il lavoro ibrido:</strong> compatibile con Gateway cifrato, OCR Azure su richiesta e Casella E2E con l'app Android.</li>
+            <li><strong>3 Modalità IA integrate:</strong> scegli in qualsiasi momento tra <em>Cloud Gateway</em>, <em>IA Locale Offline</em> (<code>llama.cpp</code> + GGUF, zero byte in rete) o <em>Studio Server On-Premise</em>.</li>
+            <li><strong>Trascrizione Audio Forense:</strong> importa <code>MP3, WAV, M4A, OGG, FLAC, AAC</code> con <strong>Whisper Locale Offline</strong> (<code>whisper.cpp</code>) o Cloud Gateway, player cifrato e timestamp <code>[MM:SS]</code> cliccabili.</li>
+            <li><strong>Citazioni cliccabili &amp; Export Word (<code>.docx</code>):</strong> clicca una fonte per aprire il PDF alla pagina esatta (<code>#page=N</code>) o il secondo audio; esporta in Word analisi, trascrizioni e dossier Note/Checklist.</li>
+            <li><strong>Updater automatico Ed25519 + barra live:</strong> controllo firma crittografica, barra di avanzamento in tempo reale (<code>%</code>, MB, velocità), backup cifrato del database e installazione guidata.</li>
+            <li><strong>OCR Tesseract + Tavolo della Difesa:</strong> 10 analisi difensive, RAG locale verificabile <code>[Sxxx]</code>, backup portatili <code>.fascicoloai</code> e Casella E2E.</li>
           </ul>
           <div class="edition-meta">
-            <div><strong>Ideale per:</strong> avvocati che desiderano uno strumento Windows stabile, immediato e leggero su qualsiasi PC.</div>
-            <div><strong>Requisiti:</strong> Windows 10/11 64-bit, nessuna GPU richiesta.</div>
+            <div><strong>Ideale per:</strong> ogni studio penale, dal singolo difensore allo studio associato, senza dover scegliere tra versione cloud e offline.</div>
+            <div><strong>Requisiti:</strong> Windows 10/11 64-bit; 8–16 GB RAM consigliati per IA locale GGUF e Whisper offline.</div>
           </div>
         </article>
 
-        <!-- FUTURE 3 MODALITA -->
-        <article id="card-future" class="edition-card featured">
-          <span class="edition-ribbon">Massima flessibilità</span>
-          <span class="edition-tag future">🔀 Future · 3 Modalità IA</span>
-          <h3>Versione 3 Opzioni IA</h3>
-          <p class="edition-sub">Un unico client evoluto che permette di cambiare motore IA in qualsiasi momento in base alla sensibilità del fascicolo.</p>
+        <!-- GATEWAY & STUDIO SERVER -->
+        <article id="card-gateway" class="edition-card">
+          <span class="edition-tag standalone">🛡️ Infrastruttura · v6.2</span>
+          <h3>Gateway &amp; Studio Server</h3>
+          <p class="edition-sub">Il ponte cifrato che gestisce licenze, aggiornamenti verificati, trascrizioni audio cloud/LAN e Casella E2E tra dispositivi.</p>
           <ul class="spec-list">
-            <li><strong>Modalità 1 · Cloud Gateway:</strong> massima capacità redazionale e analisi multi-lotto con controllo licenza e consenso esplicito.</li>
-            <li><strong>Modalità 2 · IA Locale Offline:</strong> <code>llama.cpp</code> integrato con modelli GGUF compatti (<code>LFM2.5 2.6B</code>, <code>Qwen3 4B</code>, <code>Granite 4.0 H-Tiny</code>) — zero byte in uscita.</li>
-            <li><strong>Modalità 3 · Studio Server On-Premise:</strong> collega più PC e smartphone a un server IA interno in LAN/VPN (<code>llama-server</code>, Ollama, vLLM).</li>
-            <li><strong>Importazione GGUF &amp; OCR potenziato:</strong> gestore modelli locali integrato e importazione foto con deskew e normalizzazione scanner.</li>
-            <li><strong>Interfaccia organizzata in 3 hub:</strong> accesso diretto a <em>Impostazioni AI</em>, <em>Impostazioni &amp; E2E</em> e selettore <em>Modalità</em>.</li>
+            <li><strong>Gestione licenze con scadenza (<code>expires_at</code>):</strong> pannello Admin web con quote, scadenze personalizzate e avvisi preventivi automatici sui client Windows e Android.</li>
+            <li><strong>Distribuzione aggiornamenti multi-piattaforma:</strong> canali isolati Windows (<code>stable</code>/<code>beta</code>) e Android (<code>android-stable</code>/<code>android-beta</code>) con manifest firmati Ed25519 (senza consumare quota IA).</li>
+            <li><strong>Trascrizione Audio protetta:</strong> endpoint <code>/v1/audio/transcribe</code> con consenso esplicito, utilizzabile sia verso cloud sia verso server locale dello studio.</li>
+            <li><strong>Casella E2E a conoscenza zero:</strong> conserva solo pacchetti cifrati opachi a scadenza automatica (TTL) per sincronizzare PC e smartphone.</li>
+            <li><strong>Cloud o 100% On-Premise:</strong> deployabile in Docker su VPS oppure su server GPU interno in LAN/VPN (<code>llama-server</code>, Ollama, vLLM).</li>
           </ul>
           <div class="edition-meta">
-            <div><strong>Ideale per:</strong> studi legali esigenti su riservatezza assoluta, fascicoli sensibili offline o infrastruttura di studio dedicata.</div>
-            <div><strong>Requisiti:</strong> Windows 10/11 64-bit; 8–16 GB RAM per Modalità 2 offline (GPU consigliata per modelli &gt;4B).</div>
+            <div><strong>Ideale per:</strong> gestione centralizzata di licenze, aggiornamenti sicuri e server IA dedicato di studio.</div>
+            <div><strong>Requisiti:</strong> Docker su VPS Linux o workstation/server di studio in LAN/VPN.</div>
           </div>
         </article>
       </div>
@@ -155,9 +156,9 @@
   <section id="modalita" class="section section-dark">
     <div class="container">
       <div class="section-head">
-        <span class="section-kicker">Esclusiva FascicoloAI Future</span>
+        <span class="section-kicker">Integrato in FascicoloAI Desktop v1.0.1</span>
         <h2>Come funzionano le 3 Modalità Operative IA</h2>
-        <p>Seleziona una modalità per osservare dove avviene l'elaborazione, quale traffico lascia il dispositivo e quale hardware è necessario.</p>
+        <p>Un solo client Windows ti permette di passare da una modalità all'altra in base alla sensibilità del singolo fascicolo, scegliendo dove gira l'IA e dove gira Whisper.</p>
       </div>
 
       <div class="modes-tabs" role="tablist" aria-label="Selettore modalità IA">
@@ -175,8 +176,8 @@
     <div class="container">
       <div class="section-head">
         <span class="section-kicker">Specifiche Tecniche</span>
-        <h2>Confronto dettagliato tra le tre versioni</h2>
-        <p>Tutte le edizioni condividono il medesimo vault cifrato, la logica RAG verificabile e la piena interoperabilità dei fascicoli.</p>
+        <h2>Scheda tecnica comparativa dell'ecosistema</h2>
+        <p>Desktop Unificato, App Android <em>versione mobile</em> e Gateway condividono lo stesso standard crittografico e piena interoperabilità dei fascicoli.</p>
       </div>
 
       <div class="table-wrap">
@@ -184,65 +185,65 @@
           <thead>
             <tr>
               <th>Caratteristica tecnica</th>
-              <th>📱 Mobile Android<br><small style="color:#d7cebe;font-weight:400">v0.19.2-mobile</small></th>
-              <th>💻 Desktop Standalone<br><small style="color:#d7cebe;font-weight:400">v0.19 Windows</small></th>
-              <th>🔀 Future · 3 Opzioni<br><small style="color:#e5d2b0;font-weight:400">0.20-DEV Modulare</small></th>
+              <th>💻 Desktop Unificato<br><small style="color:#e5d2b0;font-weight:400">Windows v1.0.1</small></th>
+              <th>📱 <em style="font-style:italic">versione mobile</em><br><small style="color:#d7cebe;font-weight:400">Android v1.0.2</small></th>
+              <th>🛡️ Gateway / Studio<br><small style="color:#d7cebe;font-weight:400">Server v6.2</small></th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td>Piattaforma &amp; distribuzione</td>
-              <td>APK Android nativo (Kotlin + WebView locale + Chaquopy Python 3.12)</td>
-              <td>Windows 64-bit — Installer <code>Setup.exe</code> &amp; cartella standalone</td>
-              <td>Windows 64-bit — Client modulare con runtime <code>llama.cpp</code> integrato</td>
+              <td>Installer unico Windows 64-bit (<code>Setup.exe</code>) con <code>ThreadingHTTPServer</code> locale</td>
+              <td>APK Android Release firmato permanente (Kotlin + WebView locale + Chaquopy Python 3.12)</td>
+              <td>Container Docker Python (VPS HTTPS o server interno LAN/VPN)</td>
+            </tr>
+            <tr>
+              <td>Autenticazione &amp; accesso</td>
+              <td>Login locale multi-utente (admin/utenti), token CSRF e blocco anti-bruteforce</td>
+              <td><span class="pill-yes">Biometria Hardware</span> Android Keystore (<code>BIOMETRIC_STRONG</code>), prompt automatico + blocco dopo 2 min in background</td>
+              <td>Licenze individuali con <code>expires_at</code>, device ID e pannello Admin protetto</td>
             </tr>
             <tr>
               <td>Cifratura archivio a riposo</td>
-              <td><span class="pill-yes">AES-256-GCM</span> + PBKDF2-HMAC-SHA256 in memoria privata</td>
-              <td><span class="pill-yes">AES-256-GCM</span> + PBKDF2-HMAC-SHA256 + blocco anti-bruteforce</td>
-              <td><span class="pill-yes">AES-256-GCM</span> + cartella dati isolata <code>FascicoloAI_Future</code></td>
+              <td><span class="pill-yes">AES-256-GCM</span> + PBKDF2-HMAC-SHA256 su DB, atti, audio e configurazioni</td>
+              <td><span class="pill-yes">AES-256-GCM</span> nella memoria privata + DEK cifrata nel chip sicuro Keystore</td>
+              <td>Zero archiviazione in chiaro dei fascicoli; Casella E2E solo blob cifrati a TTL</td>
             </tr>
             <tr>
               <td>Acquisizione &amp; OCR documenti</td>
-              <td><strong>Scanner A4 ML Kit</strong> (autoscatto + raddrizza) + OCR offline ML Kit + split 2-bande PNG</td>
-              <td><code>pypdf</code> + <code>pypdfium2</code> + <strong>Tesseract OCR</strong> locale + Azure OCR opzionale</td>
-              <td><code>pypdf</code> + <strong>Tesseract OCR</strong> + importazione foto con deskew/flat-field + Azure opzionale</td>
+              <td><code>pypdf</code> + <code>pypdfium2</code> + <strong>Tesseract OCR</strong> locale + import foto (deskew/flat-field) + Azure OCR opzionale</td>
+              <td><strong>Scanner A4 ML Kit</strong> (autoscatto + raddrizza fino a 30 pag.) + OCR offline ML Kit + rilettura Azure opzionale</td>
+              <td>Instradamento sicuro su Azure OCR solo su richiesta esplicita</td>
             </tr>
             <tr>
-              <td>Modalità IA supportate</td>
-              <td>Cloud Gateway / Studio Server + analisi locale deterministica</td>
-              <td>Cloud Gateway + analisi locale deterministica</td>
-              <td><span class="pill-gold">Tutte e 3</span> Cloud Gateway · <strong>IA Locale Offline (GGUF)</strong> · Studio Server LAN/VPN</td>
+              <td>Trascrizione Audio Forense</td>
+              <td><span class="pill-gold">Integrata</span> <strong>Whisper Locale Offline</strong> (<code>whisper.cpp</code>) + Cloud Gateway · player cifrato &amp; timestamp <code>[MM:SS]</code> cliccabili</td>
+              <td>Consultazione delle trascrizioni sincronizzate dal PC via Casella E2E</td>
+              <td>Endpoint <code>/v1/audio/transcribe</code> protetto da licenza e consenso esplicito</td>
             </tr>
             <tr>
-              <td>Modelli IA Offline sul PC</td>
-              <td>— (usa il Gateway o Studio Server in LAN/VPN)</td>
-              <td>— (usa il Gateway o analisi locale)</td>
-              <td><span class="pill-yes">Integrato</span> Catalogo 1-clic (LFM2.5 2.6B, Qwen3 4B, Granite 4.0) + import <code>.gguf</code></td>
+              <td>Modalità IA &amp; RAG verificabile</td>
+              <td><span class="pill-gold">Tutte e 3</span> Cloud Gateway · <strong>IA Locale Offline (GGUF)</strong> · Studio Server · citazioni PDF/Audio cliccabili</td>
+              <td>Cloud Gateway / Studio Server + analisi locale deterministica + citazioni <code>[Sxxx]</code></td>
+              <td>Supporto OpenAI / Azure e backend locali <code>openai_chat</code> (Ollama, llama-server, vLLM)</td>
             </tr>
             <tr>
-              <td>RAG locale &amp; Verifica Fonti</td>
-              <td>Indicizzazione per pagina, citazioni <code>[Sxxx]</code>, Evidence Snippet, Name Gate</td>
-              <td>Indicizzazione per pagina, citazioni <code>[Sxxx]</code>, Evidence Snippet, Name Gate</td>
-              <td>Stesso motore verificabile + profilo RAG compatto ottimizzato per IA locale su CPU</td>
+              <td>Esportazione &amp; consegna</td>
+              <td><span class="pill-yes">Word (.docx)</span> offline per analisi, trascrizioni e dossier Note/Checklist + backup <code>.fascicoloai</code></td>
+              <td>Anteprima PDF in RAM (<code>PdfRenderer</code>) + sincronizzazione E2E verso PC per export finale</td>
+              <td>— (nessun accesso ai contenuti esportati)</td>
             </tr>
             <tr>
-              <td>Strumenti difensivi</td>
-              <td>Tavolo Difesa (10), Scheda Persona, Timeline, Comparatore, Post-it, Checklist</td>
-              <td>Tavolo Difesa (10), Scheda Persona, Timeline, Comparatore, Post-it, Checklist</td>
-              <td>Tavolo Difesa (10), Scheda Persona, Timeline, Comparatore, Post-it, Checklist</td>
+              <td>Aggiornamenti sicuri</td>
+              <td><span class="pill-yes">Ed25519 + SHA-256</span> barra avanzamento live (<code>%</code>, MB, velocità) + backup cifrato DB + Inno Setup automatico</td>
+              <td><span class="pill-yes">Ed25519 + SHA-256</span> barra avanzamento live + backup cifrato DB + aggiornamento APK in-place</td>
+              <td>Pubblicazione multi-piattaforma separata Windows (<code>.exe</code>) e Android (<code>.apk</code>)</td>
             </tr>
             <tr>
               <td>Sincronizzazione PC ↔ Mobile</td>
-              <td><span class="pill-yes">Casella E2E</span> cifrata lato client (passphrase + SHA-256 + TTL)</td>
-              <td><span class="pill-yes">Casella E2E</span> + Backup cifrati <code>.fascicoloai</code> / <code>.fascicoloai-backup</code></td>
-              <td><span class="pill-yes">Casella E2E</span> + Backup cifrati + supporto <code>gateway_future</code> on-premise</td>
-            </tr>
-            <tr>
-              <td>Requisiti hardware minimi</td>
-              <td>Android 7.0+ (API 24+), <code>arm64-v8a</code>, fotocamera per scanner A4</td>
-              <td>Qualsiasi PC Windows 10/11 64-bit, 4+ GB RAM</td>
-              <td>Windows 10/11 64-bit; 8–16 GB RAM per IA offline (CPU moderna o GPU NVIDIA/AMD)</td>
+              <td><span class="pill-yes">Casella E2E</span> cifrata lato client (passphrase + SHA-256) con gestione collisioni</td>
+              <td><span class="pill-yes">Casella E2E</span> cifrata lato client in 1 clic da udienza o cancelleria</td>
+              <td>Relay opaco con scadenza automatica e conferma ricezione (ACK)</td>
             </tr>
           </tbody>
         </table>
@@ -255,8 +256,8 @@
     <div class="container">
       <div class="section-head">
         <span class="section-kicker">Scrivania del Difensore</span>
-        <h2>Dalla fotografia dell'atto alla strategia processuale</h2>
-        <p>Ogni funzione è progettata per distinguere fatti documentati, dichiarazioni e inferenze, mantenendo il pieno controllo dell'avvocato.</p>
+        <h2>Dalla fotografia dell'atto e dall'audio d'udienza alla strategia processuale</h2>
+        <p>Ogni funzione distingue fatti documentati, dichiarazioni e inferenze, mantenendo la verifica puntuale sulle fonti originali.</p>
       </div>
 
       <div class="tools-grid">
@@ -266,6 +267,16 @@
           <p>Analisi dell'imputazione, elementi a carico e a discarico, mappa testimoni, contraddizioni, lacune investigative, stress test dell'accusa, domande per l'assistito e quadro difensivo.</p>
         </div>
         <div class="tool-card gold-top">
+          <div class="tool-ico">🎙️</div>
+          <h3>Trascrizione Audio Forense</h3>
+          <p>Trascrivi udienze, colloqui e intercettazioni (<code>MP3, WAV, M4A, OGG, FLAC</code>) con <strong>Whisper Locale 100% Offline</strong> o Cloud Gateway. Riascolto dal vault cifrato e salto al secondo cliccando <code>[MM:SS]</code>.</p>
+        </div>
+        <div class="tool-card gold-top">
+          <div class="tool-ico">🔗</div>
+          <h3>Citazioni Cliccabili &amp; Export Word</h3>
+          <p>Ogni riferimento negli output IA apre subito il PDF alla pagina esatta (<code>#page=N</code>) o il punto esatto dell'audio. Esportazione 100% offline in <strong>Word (<code>.docx</code>)</strong> per analisi, trascrizioni e dossier Note/Checklist.</p>
+        </div>
+        <div class="tool-card">
           <div class="tool-ico">👤</div>
           <h3>Scheda Persona &amp; Name Gate</h3>
           <p>Isola esclusivamente le pagine in cui il nominativo compare letteralmente, separando ciò che il soggetto dichiara da ciò che viene riferito su di lui, senza giudizi di credibilità.</p>
@@ -283,12 +294,17 @@
         <div class="tool-card">
           <div class="tool-ico">📝</div>
           <h3>Post-it Cromatici &amp; Checklist</h3>
-          <p>Annotazioni del difensore per colore (criticità, a favore, questione giuridica, colloquio assistito) sempre separate dagli atti e dagli output IA, collegate a documento e pagina.</p>
+          <p>Annotazioni del difensore per colore (criticità, a favore, questione giuridica, colloquio assistito) sempre separate dagli atti e dagli output IA, esportabili in un unico Dossier Word.</p>
         </div>
         <div class="tool-card gold-top">
           <div class="tool-ico">🔄</div>
           <h3>Casella E2E PC ↔ Mobile</h3>
           <p>Fotografi un verbale in cancelleria con lo smartphone e lo ritrovi subito sul PC di studio (o viceversa) tramite pacchetto cifrato end-to-end verificato con SHA-256.</p>
+        </div>
+        <div class="tool-card green-top">
+          <div class="tool-ico">⬆️</div>
+          <h3>Aggiornamenti Live Ed25519</h3>
+          <p>Ricevi le nuove versioni Windows e Android direttamente in app con verifica firma digitale Ed25519, barra di avanzamento in tempo reale e backup cifrato automatico prima di ogni aggiornamento.</p>
         </div>
       </div>
     </div>
@@ -300,21 +316,29 @@
       <div class="section-head">
         <span class="section-kicker">Privacy by Design</span>
         <h2>Sicurezza tecnica pensata per il segreto professionale</h2>
-        <p>Nessun compromesso sull'archiviazione locale, sulla tracciabilità delle citazioni e sul perimetro dei dati.</p>
+        <p>Archiviazione cifrata, biometria hardware su mobile, aggiornamenti verificati crittograficamente e tracciabilità di ogni citazione.</p>
       </div>
 
       <div class="security-grid">
         <div class="sec-card">
           <h3>🔐 Vault locale AES-256-GCM</h3>
-          <p>Database SQLite, atti caricati, PDF generati da fotocamera e configurazioni sono cifrati a riposo con chiave derivata via <code>PBKDF2-HMAC-SHA256</code>. L'accesso è protetto da autenticazione locale multi-utente, token CSRF e blocco anti-bruteforce.</p>
+          <p>Database SQLite, atti PDF, file audio originali, scansioni e configurazioni sono cifrati a riposo con chiave derivata via <code>PBKDF2-HMAC-SHA256</code>. L'accesso è protetto da autenticazione locale multi-utente, token CSRF e blocco anti-bruteforce.</p>
         </div>
         <div class="sec-card">
-          <h3>📑 Zero invio integrale dei PDF</h3>
-          <p>Anche in modalità Cloud, i documenti originali non lasciano mai il dispositivo in blocco: il client indicizza localmente per pagina e seleziona solo i segmenti strettamente pertinenti, richiedendo un consenso esplicito nelle impostazioni.</p>
+          <h3>👆 Biometria Hardware su Android</h3>
+          <p>Su <em>FascicoloAI versione mobile</em> lo sblocco con impronta o volto usa <code>Android Keystore</code> hardware (<code>BIOMETRIC_STRONG</code>): la password non viene mai memorizzata, la chiave si invalida se cambiano le impronte sul telefono e l'app si riblocca dopo 2 minuti in background.</p>
+        </div>
+        <div class="sec-card">
+          <h3>📑 Zero invio integrale di PDF e Audio</h3>
+          <p>Anche in modalità Cloud, i documenti originali non lasciano mai il dispositivo in blocco: il client indicizza localmente per pagina e invia solo i segmenti selezionati dal RAG, previo consenso esplicito. Audio e IA possono lavorare anche 100% offline.</p>
         </div>
         <div class="sec-card">
           <h3>🎯 Verifica locale delle citazioni [Sxxx]</h3>
-          <p>Ogni riferimento generato dall'IA viene controllato localmente tramite <em>Name Gate</em> e <em>Citation Pruning</em>: citazioni non autorizzate vengono neutralizzate e a piè di pagina compaiono gli <em>Evidence Snippet</em> estratti direttamente dagli atti.</p>
+          <p>Ogni riferimento generato dall'IA viene validato localmente tramite <em>Name Gate</em> e <em>Citation Pruning</em>: citazioni non autorizzate vengono neutralizzate e a piè di pagina compaiono gli <em>Evidence Snippet</em> cliccabili sugli atti originali.</p>
+        </div>
+        <div class="sec-card">
+          <h3>🛡️ Aggiornamenti crittografici Ed25519</h3>
+          <p>Ogni pacchetto <code>.exe</code> o <code>.apk</code> viene accettato solo se supera la verifica della firma digitale asimmetrica <code>Ed25519</code> (chiave pubblica integrata nel client) e dell'impronta <code>SHA-256</code>, creando prima una copia cifrata del database.</p>
         </div>
         <div class="sec-card">
           <h3>☁️ Scambio E2E a conoscenza zero</h3>
@@ -330,7 +354,7 @@
       <div class="section-head">
         <span class="section-kicker">Guida alla Scelta</span>
         <h2>Quale configurazione si adatta meglio al tuo studio?</h2>
-        <p>Rispondi a tre domande rapide per individuare la combinazione ideale tra Mobile, Standalone e Future.</p>
+        <p>Rispondi a tre domande rapide per individuare la configurazione ideale del Client Desktop Unificato e dell'app Android.</p>
       </div>
 
       <div class="advisor-box">
@@ -377,11 +401,41 @@
       <div class="faq-list">
         <div class="faq-item open">
           <button type="button" class="faq-btn">
-            Posso usare la versione Android e una versione PC insieme?
+            Come funziona lo sblocco biometrico su Android? La mia password viene salvata sul telefono?
             <span class="plus">+</span>
           </button>
           <div class="faq-body">
-            Sì. Sia la versione <strong>Desktop Standalone 0.19</strong> sia <strong>FascicoloAI Future</strong> condividono il medesimo protocollo della <strong>Casella cifrata E2E</strong>: puoi scansionare gli atti in cancelleria con l'app Android, inviare il fascicolo cifrato in un clic e aprirlo subito sul PC (o portare in udienza sul telefono i fascicoli già preparati in studio).
+            No: la password non viene mai salvata da nessuna parte. Quando attivi lo sblocco biometrico su <strong>FascicoloAI <em>versione mobile</em> (v1.0.2)</strong>, Android genera una chiave AES-256 nel chip sicuro hardware (<code>Android Keystore</code>, livello <code>BIOMETRIC_STRONG</code>) che cifra solo la chiave dell'archivio locale. All'apertura appare automaticamente il prompt impronta/volto; se cambi le impronte del telefono la chiave si invalida subito e viene richiesta la password. Inoltre l'app si riblocca automaticamente dopo 2 minuti in background.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-btn">
+            Come funziona la trascrizione audio di udienze e intercettazioni? I file escono dal PC?
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-body">
+            Nel <strong>Desktop Unificato v1.0.1</strong> puoi scegliere per ogni trascrizione tra <strong>Whisper Locale 100% Offline</strong> (<code>whisper.cpp</code>, installabile in 1 clic: l'audio non lascia mai il PC) oppure il <strong>Cloud / Studio Gateway</strong> (solo con licenza attiva e consenso esplicito). L'audio originale resta cifrato nel vault, è riascoltabile direttamente nel browser con timestamp <code>[MM:SS]</code> cliccabili, viene indicizzato nel RAG locale ed è esportabile in Word (<code>.docx</code>).
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-btn">
+            Posso usare il client Desktop Windows e l'app Android insieme?
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-body">
+            Sì. <strong>FascicoloAI Desktop v1.0.1</strong> e <strong>FascicoloAI <em>versione mobile</em> v1.0.2</strong> condividono il medesimo protocollo della <strong>Casella cifrata E2E</strong>: puoi scansionare gli atti in cancelleria con l'app Android, inviare il fascicolo cifrato in un clic e aprirlo subito sul PC per le analisi approfondite o l'export Word (oppure portare in udienza sul telefono i fascicoli già preparati in studio).
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-btn">
+            Come funzionano gli aggiornamenti automatici senza rischiare di perdere i fascicoli?
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-body">
+            Sia su Windows sia su Android, l'updater verifica la firma crittografica <strong>Ed25519</strong> e l'hash <strong>SHA-256</strong> del pacchetto mostrando una <strong>barra di avanzamento in tempo reale</strong> (percentuale, MB scaricati, velocità e fase corrente). Prima di avviare l'installer crea sempre una copia di sicurezza cifrata preventiva del database locale e aggiorna l'app in-place mantenendo intatti tutti i fascicoli.
           </div>
         </div>
 
@@ -391,17 +445,7 @@
             <span class="plus">+</span>
           </button>
           <div class="faq-body">
-            In <strong>FascicoloAI Future (Modalità 2)</strong> il motore <code>llama.cpp</code> gira anche su sola CPU con modelli leggeri 4-bit come <code>LFM2.5-2.6B-Q4_0</code> o <code>Qwen3-4B</code>. Su PC d'ufficio privi di GPU i tempi di risposta sono leggermente più lunghi rispetto al Cloud, ma il sistema resta completamente utilizzabile offline per sintesi, estrazioni e domande sui fascicoli. Su workstation con GPU dedicata o tramite <em>Studio Server On-Premise</em> le risposte diventano quasi istantanee.
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button type="button" class="faq-btn">
-            L'OCR fotografico su Android funziona anche senza connessione Internet?
-            <span class="plus">+</span>
-          </button>
-          <div class="faq-body">
-            Sì. Lo Scanner documenti A4 e il riconoscimento ottico dei caratteri (Google ML Kit on-device) operano direttamente sul telefono, insieme alla pre-elaborazione lossless e al riordino geometrico delle righe. Eventualmente, se configurato e autorizzato, è sempre disponibile anche la rilettura cloud con Azure Document Intelligence.
+            Nella <strong>Modalità 2 (IA Locale Offline)</strong> integrata in FascicoloAI Desktop v1.0.1, il motore <code>llama.cpp</code> gira anche su sola CPU con modelli leggeri 4-bit come <code>LFM2.5-2.6B</code>, <code>Qwen3-4B</code> o <code>Granite 4.0 H-Tiny</code>. Su PC d'ufficio senza GPU i tempi di risposta sono leggermente più lunghi rispetto al Cloud, ma il sistema resta 100% utilizzabile offline per sintesi, estrazioni e domande sui fascicoli. Con GPU dedicata o tramite <em>Studio Server On-Premise</em> le risposte diventano quasi istantanee.
           </div>
         </div>
 
@@ -411,7 +455,7 @@
             <span class="plus">+</span>
           </button>
           <div class="faq-body">
-            No. FascicoloAI è uno strumento di supporto all'organizzazione e all'analisi documentale. Ogni sintesi, cronologia, scheda persona o bozza prodotta da modelli locali o cloud va sempre verificata dal difensore sugli atti originali prima di qualsiasi utilizzo processuale.
+            No. FascicoloAI è uno strumento di supporto all'organizzazione e all'analisi documentale. Ogni sintesi, trascrizione, cronologia o scheda persona prodotta da modelli locali o cloud va sempre verificata dal difensore sugli atti originali — operazione resa immediata dalle citazioni cliccabili a pagina e timestamp esatti.
           </div>
         </div>
       </div>
@@ -425,15 +469,15 @@
       <div>
         <img src="assets/branding/FascicoloAI_Scritta_Logo_Scuro.png" alt="FascicoloAI Avvocato" class="footer-logo">
         <p class="footer-note">
-          Ecosistema digitale per la difesa penale · Versione Android Mobile, Desktop Standalone 0.19 e Future 3 Modalità IA.
+          Ecosistema digitale per la difesa penale · Desktop Unificato Windows v1.0.1, Android <em>versione mobile</em> v1.0.2 e Gateway v6.2.
         </p>
       </div>
       <div class="footer-disclaimer">
-        <strong>Avvertenza professionale:</strong> bozza dimostrativa del sito informativo di FascicoloAI. I contenuti tecnici riflettono l'architettura attuale dei client Desktop e Android (vault AES-256-GCM, RAG locale verificabile, OCR offline e Casella cifrata E2E). Ogni elaborazione assistita dall'IA richiede sempre il controllo diretto dell'avvocato sugli atti originali.
+        <strong>Avvertenza professionale:</strong> sito informativo di FascicoloAI Avvocato. I contenuti tecnici riflettono l'architettura attuale dell'ecosistema (vault AES-256-GCM, sblocco biometrico hardware Android, 3 modalità IA, Trascrizione Audio Forense Whisper, citazioni cliccabili, export Word <code>.docx</code>, aggiornamenti firmati Ed25519 e Casella cifrata E2E). Ogni elaborazione assistita dall'IA richiede sempre il controllo diretto dell'avvocato sugli atti originali.
       </div>
     </div>
     <div class="footer-bottom">
-      <span>FascicoloAI Avvocato — Bozza Sito Web</span>
+      <span>FascicoloAI Avvocato — Desktop v1.0.1 · Mobile v1.0.2</span>
       <span>Architettura Desktop · Android · On-Premise</span>
     </div>
   </div>

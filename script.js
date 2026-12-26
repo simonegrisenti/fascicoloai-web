@@ -1,46 +1,46 @@
 const MODE_DATA = {
   cloud: {
     title: "Modalità 1 · Cloud Gateway Protetto",
-    desc: "Quando occorre la massima potenza redazionale su fascicoli voluminosi o analisi massive multi-lotto, il client invia al Gateway cifrato solo i segmenti selezionati dal RAG locale. I PDF originali non vengono mai caricati in blocco.",
-    where: "Provider Cloud via Gateway cifrato",
+    desc: "Quando occorre la massima potenza redazionale su fascicoli voluminosi, analisi massive multi-lotto o trascrizioni audio rapide via Gateway, il client invia solo i segmenti selezionati dal RAG locale. I PDF originali non vengono mai caricati in blocco.",
+    where: "Provider Cloud via Gateway v6.2 cifrato",
     outbound: "Solo estratti RAG selezionati (mai PDF interi)",
-    hardware: "Qualsiasi PC Windows o Android",
+    hardware: "Qualsiasi PC Windows o smartphone Android",
     ideal: "Redazione complessa, analisi massive, massima velocità",
     steps: [
-      "1. Vault locale AES-256-GCM indicizza gli atti per pagina sul PC",
-      "2. RAG locale seleziona i frammenti pertinenti alla domanda",
-      "3. Invio cifrato dei soli estratti al Gateway (previo consenso esplicito)",
-      "4. Verifica locale delle citazioni [Sxxx] con Evidence Snippet testuale"
+      "1. Vault locale AES-256-GCM indicizza atti PDF e trascrizioni audio per pagina",
+      "2. RAG locale seleziona i frammenti pertinenti alla domanda difensiva",
+      "3. Invio cifrato dei soli estratti al Gateway (licenza + consenso esplicito)",
+      "4. Verifica locale citazioni [Sxxx] cliccabili su PDF/Audio + export Word (.docx)"
     ],
-    badge: "Massima capacità di ragionamento · Controllo licenza e consenso esplicito"
+    badge: "Massima capacità di ragionamento · Controllo licenza, scadenza e consenso esplicito"
   },
   local: {
-    title: "Modalità 2 · IA Locale Embedded (100% Offline)",
-    desc: "Motore llama.cpp (llama-server.exe) integrato direttamente nel client Windows con catalogo 1-clic per modelli GGUF compatti 4-bit (LiquidAI LFM2.5 2.6B, Qwen3 4B, Granite 4.0 H-Tiny) o file .gguf personalizzati.",
+    title: "Modalità 2 · IA Locale Offline (GGUF + Whisper)",
+    desc: "Integrata nel client Windows Unificato v1.0.1: motore llama.cpp (llama-server.exe) con catalogo 1-clic per modelli GGUF compatti 4-bit (LiquidAI LFM2.5 2.6B, Qwen3 4B, Granite 4.0 H-Tiny) e Whisper Locale Offline (whisper.cpp) per le trascrizioni audio.",
     where: "Interamente su CPU / GPU del tuo PC",
     outbound: "ZERO byte su Internet (100% offline)",
     hardware: "PC Windows 8–16 GB RAM (CPU moderna o GPU)",
-    ideal: "Fascicoli ultra-riservati, lavoro senza rete, zero costi API",
+    ideal: "Fascicoli ultra-riservati, audio sensibili offline, zero costi API",
     steps: [
-      "1. Vault locale AES-256-GCM e indicizzazione locale per pagina",
+      "1. Vault locale AES-256-GCM con OCR Tesseract e Whisper offline integrati",
       "2. Profilo RAG compatto calibrato per risposta rapida su CPU/GPU",
       "3. Elaborazione locale con llama-server.exe + modello .gguf sul PC",
-      "4. Output salvato nel database cifrato con verifica fonti [Sxxx]"
+      "4. Output cifrato con citazioni cliccabili [Sxxx] ed export Word (.docx) offline"
     ],
-    badge: "Privacy assoluta · Nessuna connessione, nessuna API key, nessuna licenza cloud"
+    badge: "Privacy assoluta · Nessuna connessione, nessuna API key, zero dati fuori dal PC"
   },
   studio: {
     title: "Modalità 3 · Studio Server On-Premise (LAN / VPN)",
-    desc: "Un singolo PC o server dedicato nello Studio Legale ospita modelli IA di fascia media o alta (8B–32B su GPU) dietro il Gateway privato di studio: tutte le postazioni desktop e gli smartphone Android si collegano in rete locale o VPN.",
+    desc: "Un singolo PC o server dedicato nello Studio Legale ospita modelli IA di fascia media o alta (8B–32B su GPU) dietro il Gateway privato v6.2: tutte le postazioni Windows e gli smartphone Android versione mobile si collegano in rete locale o VPN.",
     where: "Server interno dello Studio Legale (LAN/VPN)",
     outbound: "ZERO traffico verso cloud esterni",
     hardware: "1 server GPU in studio; client leggeri su PC e Android",
     ideal: "Studi associati, team difensivi, prestazioni elevate in sede",
     steps: [
-      "1. Postazioni PC e smartphone Android interrogano il Gateway interno",
+      "1. Postazioni PC v1.0.1 e Android v1.0.2 interrogano il Gateway interno",
       "2. Il Gateway instrada su llama-server, Ollama o vLLM dello studio",
-      "3. Gestione licenze interne e quote dal pannello Admin dello studio",
-      "4. Tutti i dati restano entro il perimetro fisico dello Studio Legale"
+      "3. Gestione licenze con scadenza, quote e aggiornamenti Ed25519 dal pannello Admin",
+      "4. Tutti i dati, audio e fascicoli restano entro il perimetro fisico dello Studio"
     ],
     badge: "Un solo hardware condiviso · Zero dipendenza da cloud esterni"
   }
@@ -92,46 +92,46 @@ function updateAdvisor() {
 
   if (privacy === "offline" || context === "studio") {
     title = mobility === "yes"
-      ? "FascicoloAI Future (3 Modalità) + App Android Mobile"
-      : "FascicoloAI Future · Edizione 3 Modalità IA";
+      ? "Desktop Unificato v1.0.1 + App Android versione mobile v1.0.2"
+      : "FascicoloAI Desktop Unificato (Windows v1.0.1)";
     if (context === "studio") {
-      summary = "Per uno studio associato con più colleghi, l'architettura Studio Server On-Premise di FascicoloAI Future unisce velocità da GPU dedicata e perimetro dati 100% interno.";
+      summary = "Per uno studio associato con più colleghi, il Client Desktop Unificato v1.0.1 collegato al Gateway v6.2 On-Premise unisce velocità da GPU dedicata, perimetro dati interno e aggiornamenti centralizzati Ed25519.";
       bullets = [
-        "Modalità 3 (Studio Server) in LAN/VPN per tutte le postazioni desktop",
-        "Possibilità di passare in 1 clic a IA Locale Offline o Cloud Gateway",
+        "Modalità 3 (Studio Server) in LAN/VPN per tutte le postazioni + licenze con scadenza",
+        "Trascrizione Audio Forense (Whisper), citazioni PDF/Audio cliccabili ed export Word (.docx)",
         mobility === "yes"
-          ? "App Android 0.19.2 con Scanner A4 ML Kit e Casella E2E verso il PC di studio"
-          : "Vault cifrato AES-256-GCM e backup portatili .fascicoloai"
+          ? "App Android versione mobile v1.0.2 con sblocco biometrico hardware, Scanner A4 e Casella E2E"
+          : "Possibilità di passare in 1 clic a IA Locale Offline (GGUF) o Cloud Gateway"
       ];
     } else {
-      summary = "Se lavori su fascicoli che non devono mai toccare la rete, FascicoloAI Future ti permette di elaborare interamente in locale (Modalità 2 Offline) e attivare il Cloud solo quando lo decidi tu.";
+      summary = "Se lavori su fascicoli che non devono mai toccare la rete, il Client Desktop Unificato v1.0.1 ti permette di elaborare documenti e audio interamente in locale (Modalità 2 Offline) e attivare il Cloud solo quando lo decidi tu.";
       bullets = [
-        "Motore llama-server integrato con modelli GGUF compatti (LFM2.5 2.6B / Qwen3 4B)",
-        "Zero dati in uscita, nessuna API key richiesta per le analisi offline",
+        "IA Locale llama.cpp (LFM2.5 2.6B / Qwen3 4B) + Whisper Locale Offline per audio forense",
+        "Citazioni cliccabili su PDF e audio, export Word (.docx) offline e zero costi API",
         mobility === "yes"
-          ? "Abbinabile all'app Android per fotografare atti in cancelleria con OCR offline"
-          : "OCR locale Tesseract integrato per PDF scansionati e foto"
+          ? "Abbinabile all'app Android v1.0.2 con biometria hardware e Scanner A4 offline in cancelleria"
+          : "OCR locale Tesseract integrato e backup cifrati AES-256-GCM (.fascicoloai)"
       ];
     }
   } else if (mobility === "only") {
-    title = "FascicoloAI Mobile Android (0.19.2-mobile)";
-    summary = "Ideale per consultare il fascicolo in udienza, fotografare atti in cancelleria con lo Scanner documenti A4 e avere subito testo ricercabile offline sul telefono.";
+    title = "FascicoloAI versione mobile (Android v1.0.2)";
+    summary = "Ideale per consultare il fascicolo in udienza con accesso immediato tramite impronta o volto, fotografare atti in cancelleria con lo Scanner documenti A4 e avere subito testo ricercabile offline sul telefono.";
     bullets = [
-      "Scanner documenti A4 nativo ML Kit con autoscatto e correzione prospettiva",
-      "OCR offline on-device con ricostruzione geometrica delle righe",
-      "Archivio cifrato AES-256-GCM nella memoria privata dell'app + Casella E2E"
+      "Sblocco biometrico hardware (Android Keystore BIOMETRIC_STRONG) + blocco auto dopo 2 min",
+      "Scanner documenti A4 nativo ML Kit con autoscatto, raddrizzamento e OCR offline",
+      "Aggiornamenti OTA firmati Ed25519 con barra live + Casella cifrata E2E verso il PC"
     ];
   } else {
     title = mobility === "yes"
-      ? "Desktop Standalone 0.19 + App Android Mobile"
-      : "FascicoloAI Desktop Standalone (v0.19)";
-    summary = "La scelta più rapida e immediata: installer Windows pronto all'uso con tutte le funzioni difensive, OCR offline integrato e collegamento cifrato al Gateway.";
+      ? "Desktop Unificato v1.0.1 + App Android versione mobile v1.0.2"
+      : "FascicoloAI Desktop Unificato (Windows v1.0.1)";
+    summary = "La configurazione completa e pronta all'uso: un unico installer Windows con Cloud Gateway, IA Locale Offline già inclusa, trascrizione audio Whisper, citazioni cliccabili ed export Word (.docx).";
     bullets = [
-      "Installazione Windows in 1 clic (Setup.exe) senza configurazioni complesse",
-      "Tavolo della Difesa (10 analisi), Scheda Persona, Timeline e Comparatore",
+      "Installer unico Windows con aggiornamenti automatici firmati Ed25519 e barra live",
+      "Tavolo della Difesa (10 analisi), Audio Forense Whisper, Timeline, Comparatore ed export .docx",
       mobility === "yes"
-        ? "Sincronizzazione in 1 clic con lo smartphone Android tramite Casella cifrata E2E"
-        : "Backup cifrati completi e per singolo fascicolo (.fascicoloai)"
+        ? "Sincronizzazione in 1 clic con Android v1.0.2 (sblocco biometrico + Scanner A4) via Casella E2E"
+        : "Backup cifrati completi e per singolo fascicolo (.fascicoloai) + IA Locale Offline sempre pronta"
     ];
   }
 

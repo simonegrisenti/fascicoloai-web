@@ -486,6 +486,24 @@ code {
   margin-bottom: 8px;
 }
 
+.mobile-italic-title {
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 15px;
+  color: var(--gold-600);
+  letter-spacing: 0.4px;
+  margin-top: 2px;
+}
+
+.mobile-italic-inline {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--gold-300);
+}
+
 .edition-sub {
   color: var(--ink-500);
   font-size: 14.5px;
