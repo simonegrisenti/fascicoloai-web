@@ -16,7 +16,7 @@ const MODE_DATA = {
   },
   local: {
     title: "Modalità 2 · IA Locale Offline (GGUF + Whisper + Normattiva)",
-    desc: "Integrata nel client Windows Unificato v1.0.3: motore llama.cpp (llama-server.exe) con download 1-clic (e pulsante Interrompi download con pulizia .part), importazione nativa Sfoglia .gguf dal PC, Whisper Locale Offline e codici Normattiva Open Data in cache SQLite locale.",
+    desc: "Integrata nel client Windows Unificato v1.0.4: motore llama.cpp ottimizzato (cache KV Q8_0, --cache-reuse, contesto 8K), ricerca BM25 + bigrammi, Comparatore incrociato su tutte le pagine, stato live con token/s e pulsante Interrompi elaborazione, Sfoglia .gguf, Whisper Offline e Normattiva SQLite locale.",
     where: "Interamente su CPU / GPU del tuo PC",
     outbound: "ZERO byte su Internet (100% offline)",
     hardware: "PC Windows 8–16 GB RAM (CPU moderna o GPU)",
@@ -31,15 +31,15 @@ const MODE_DATA = {
   },
   studio: {
     title: "Modalità 3 · Studio Server On-Premise (LAN / VPN)",
-    desc: "Un singolo PC o server dedicato nello Studio Legale ospita modelli IA di fascia media o alta (8B–32B su GPU) dietro il Gateway privato v6.2: tutte le postazioni Windows e gli smartphone Android versione mobile si collegano in rete locale o VPN.",
+    desc: "Nuovo installer Windows chiavi in mano FascicoloAI Studio Server v1.0.0 (oppure Gateway v6.2 Docker): Wizard guidato /setup con rilevamento automatico GPU (Vulkan/CUDA/CPU), modelli 8B–32B, Whisper locale, abbinamento 1-clic con QR Code SVG, licenza Studio firmata offline Ed25519 (con prova 14 giorni) e auto-updater.",
     where: "Server interno dello Studio Legale (LAN/VPN)",
     outbound: "ZERO traffico verso cloud esterni",
     hardware: "1 server GPU in studio; client leggeri su PC e Android",
     ideal: "Studi associati, team difensivi, prestazioni elevate in sede",
     steps: [
-      "1. Postazioni PC v1.0.3 e Android v1.0.3 interrogano il Gateway interno",
-      "2. Il Gateway instrada su llama-server, Ollama o vLLM dello studio",
-      "3. Gestione licenze con scadenza, quote e aggiornamenti diretti Ed25519 dal pannello Admin",
+      "1. Postazioni PC v1.0.4 e Android v1.0.4 si collegano via QR Code / codice abbinamento al server LAN/VPN",
+      "2. Studio Server gestisce llama-server (Vulkan/CUDA/CPU) o Ollama/vLLM + Whisper locale",
+      "3. Licenza commerciale Studio verificata offline (Ed25519) + auto-updater online o air-gapped con backup DB",
       "4. Tutti i dati, audio e fascicoli restano entro il perimetro fisico dello Studio"
     ],
     badge: "Un solo hardware condiviso · Zero dipendenza da cloud esterni"
@@ -92,45 +92,45 @@ function updateAdvisor() {
 
   if (privacy === "offline" || context === "studio") {
     title = mobility === "yes"
-      ? "Desktop Unificato v1.0.3 + App Android versione mobile v1.0.3"
-      : "FascicoloAI Desktop Unificato (Windows v1.0.3)";
+      ? "Desktop Unificato v1.0.4 + App Android versione mobile v1.0.4"
+      : "FascicoloAI Desktop Unificato (Windows v1.0.4)";
     if (context === "studio") {
-      summary = "Per uno studio associato con più colleghi, il Client Desktop Unificato v1.0.3 collegato al Gateway v6.2 On-Premise unisce velocità da GPU dedicata, Normattiva offline con multivigenza, perimetro dati interno e aggiornamenti diretti Ed25519.";
+      summary = "Per uno studio associato con più colleghi, il Client Desktop Unificato v1.0.4 collegato all'installer FascicoloAI Studio Server v1.0.0 On-Premise unisce velocità da GPU dedicata, abbinamento 1-clic/QR, Normattiva offline, perimetro dati interno e aggiornamenti diretti Ed25519.";
       bullets = [
-        "Modalità 3 (Studio Server) in LAN/VPN per tutte le postazioni + licenze con scadenza",
-        "Normattiva Open Data offline, Trascrizione Audio Forense (Whisper), citazioni cliccabili ed export Word (.docx)",
+        "Studio Server Windows v1.0.0 chiavi in mano (Wizard /setup, Vulkan/CUDA/CPU, QR abbinamento, licenza Studio Ed25519)",
+        "BM25 + Comparatore incrociato, Normattiva offline, Trascrizione Audio Forense (Whisper), citazioni cliccabili ed export Word (.docx)",
         mobility === "yes"
-          ? "App Android versione mobile v1.0.3 con biometria hardware, Normattiva offline, Thinking IA, Scanner A4 e Casella E2E"
+          ? "App Android versione mobile v1.0.4 con biometria hardware, BM25, Normattiva offline, Thinking IA con Interrompi, Scanner A4 e Casella E2E"
           : "Possibilità di passare in 1 clic a IA Locale Offline (GGUF con Sfoglia/Interrompi) o Cloud Gateway"
       ];
     } else {
-      summary = "Se lavori su fascicoli che non devono mai toccare la rete, il Client Desktop Unificato v1.0.3 ti permette di elaborare documenti, audio e codici Normattiva interamente in locale (Modalità 2 Offline) e attivare il Cloud solo quando lo decidi tu.";
+      summary = "Se lavori su fascicoli che non devono mai toccare la rete, il Client Desktop Unificato v1.0.4 ti permette di elaborare documenti, audio e codici Normattiva interamente in locale (Modalità 2 Offline) con motore BM25, Comparatore incrociato e pulsante Interrompi.";
       bullets = [
-        "IA Locale llama.cpp (Sfoglia/Importa .gguf + Interrompi download) + Whisper Offline + Normattiva Open Data offline",
-        "Citazioni cliccabili su PDF, audio e norme, indicatore Thinking IA, export Word (.docx) offline e zero costi API",
+        "IA Locale llama.cpp (cache KV Q8_0, Sfoglia .gguf, pulsante Interrompi) + Whisper Offline + Normattiva Open Data offline",
+        "Citazioni cliccabili su PDF, audio e norme, stato live con token/s, export Word (.docx) offline e zero costi API",
         mobility === "yes"
-          ? "Abbinabile all'app Android v1.0.3 con biometria hardware, Normattiva offline e Scanner A4 in cancelleria"
+          ? "Abbinabile all'app Android v1.0.4 con biometria hardware, BM25, Normattiva offline e Scanner A4 in cancelleria"
           : "OCR locale Tesseract integrato e backup cifrati AES-256-GCM (.fascicoloai)"
       ];
     }
   } else if (mobility === "only") {
-    title = "FascicoloAI versione mobile (Android v1.0.3)";
-    summary = "Ideale per consultare il fascicolo e i codici Normattiva offline in udienza con accesso immediato tramite impronta o volto, fotografare atti in cancelleria con lo Scanner documenti A4 e avere subito testo ricercabile offline sul telefono.";
+    title = "FascicoloAI versione mobile (Android v1.0.4)";
+    summary = "Ideale per consultare il fascicolo e i codici Normattiva offline in udienza con accesso immediato tramite impronta o volto, fotografare atti in cancelleria con lo Scanner documenti A4 e avere subito ricerca BM25 offline sul telefono.";
     bullets = [
       "Sblocco biometrico hardware (Android Keystore BIOMETRIC_STRONG) + blocco auto dopo 2 min",
-      "Normattiva Open Data offline con multivigenza, citazioni cliccabili, indicatore Thinking IA e Scanner A4 ML Kit",
+      "BM25 + Comparatore incrociato, Normattiva Open Data offline con multivigenza, Thinking IA con Interrompi e Scanner A4 ML Kit",
       "Aggiornamenti OTA diretti firmati Ed25519 con barra live + Casella cifrata E2E verso il PC"
     ];
   } else {
     title = mobility === "yes"
-      ? "Desktop Unificato v1.0.3 + App Android versione mobile v1.0.3"
-      : "FascicoloAI Desktop Unificato (Windows v1.0.3)";
-    summary = "La configurazione completa e pronta all'uso: un unico installer Windows con Cloud Gateway, IA Locale Offline già inclusa, Normattiva Open Data con multivigenza, trascrizione audio Whisper, citazioni cliccabili ed export Word (.docx).";
+      ? "Desktop Unificato v1.0.4 + App Android versione mobile v1.0.4"
+      : "FascicoloAI Desktop Unificato (Windows v1.0.4)";
+    summary = "La configurazione completa e pronta all'uso: un unico installer Windows con Cloud Gateway, IA Locale Offline potenziata (BM25 + Comparatore incrociato + KV Q8_0), Normattiva Open Data con multivigenza, audio Whisper, citazioni cliccabili ed export Word (.docx).";
     bullets = [
-      "Installer unico Windows con aggiornamenti diretti firmati Ed25519 (senza versioni intermedie) e barra live",
-      "Tavolo della Difesa (10 analisi), Normattiva offline, Audio Whisper, indicatore Thinking IA ed export .docx",
+      "Installer unico Windows con aggiornamenti diretti firmati Ed25519 e barra live",
+      "Tavolo della Difesa (10 analisi), BM25 + Comparatore incrociato, Normattiva offline, Audio Whisper, Thinking IA con Interrompi ed export .docx",
       mobility === "yes"
-        ? "Sincronizzazione in 1 clic con Android v1.0.3 (biometria + Normattiva offline + Scanner A4) via Casella E2E"
+        ? "Sincronizzazione in 1 clic con Android v1.0.4 (biometria + BM25 + Normattiva offline + Scanner A4) via Casella E2E"
         : "Backup cifrati completi e per singolo fascicolo (.fascicoloai) + IA Locale Offline sempre pronta"
     ];
   }
