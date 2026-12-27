@@ -37,7 +37,7 @@ const MODE_DATA = {
     hardware: "1 server GPU in studio; client leggeri su PC e Android",
     ideal: "Studi associati, team difensivi, prestazioni elevate in sede",
     steps: [
-      "1. Postazioni PC v1.0.3 e Android v1.0.2 interrogano il Gateway interno",
+      "1. Postazioni PC v1.0.3 e Android v1.0.3 interrogano il Gateway interno",
       "2. Il Gateway instrada su llama-server, Ollama o vLLM dello studio",
       "3. Gestione licenze con scadenza, quote e aggiornamenti diretti Ed25519 dal pannello Admin",
       "4. Tutti i dati, audio e fascicoli restano entro il perimetro fisico dello Studio"
@@ -92,7 +92,7 @@ function updateAdvisor() {
 
   if (privacy === "offline" || context === "studio") {
     title = mobility === "yes"
-      ? "Desktop Unificato v1.0.3 + App Android versione mobile v1.0.2"
+      ? "Desktop Unificato v1.0.3 + App Android versione mobile v1.0.3"
       : "FascicoloAI Desktop Unificato (Windows v1.0.3)";
     if (context === "studio") {
       summary = "Per uno studio associato con più colleghi, il Client Desktop Unificato v1.0.3 collegato al Gateway v6.2 On-Premise unisce velocità da GPU dedicata, Normattiva offline con multivigenza, perimetro dati interno e aggiornamenti diretti Ed25519.";
@@ -100,7 +100,7 @@ function updateAdvisor() {
         "Modalità 3 (Studio Server) in LAN/VPN per tutte le postazioni + licenze con scadenza",
         "Normattiva Open Data offline, Trascrizione Audio Forense (Whisper), citazioni cliccabili ed export Word (.docx)",
         mobility === "yes"
-          ? "App Android versione mobile v1.0.2 con sblocco biometrico hardware, Scanner A4 e Casella E2E"
+          ? "App Android versione mobile v1.0.3 con biometria hardware, Normattiva offline, Thinking IA, Scanner A4 e Casella E2E"
           : "Possibilità di passare in 1 clic a IA Locale Offline (GGUF con Sfoglia/Interrompi) o Cloud Gateway"
       ];
     } else {
@@ -109,28 +109,28 @@ function updateAdvisor() {
         "IA Locale llama.cpp (Sfoglia/Importa .gguf + Interrompi download) + Whisper Offline + Normattiva Open Data offline",
         "Citazioni cliccabili su PDF, audio e norme, indicatore Thinking IA, export Word (.docx) offline e zero costi API",
         mobility === "yes"
-          ? "Abbinabile all'app Android v1.0.2 con biometria hardware e Scanner A4 offline in cancelleria"
+          ? "Abbinabile all'app Android v1.0.3 con biometria hardware, Normattiva offline e Scanner A4 in cancelleria"
           : "OCR locale Tesseract integrato e backup cifrati AES-256-GCM (.fascicoloai)"
       ];
     }
   } else if (mobility === "only") {
-    title = "FascicoloAI versione mobile (Android v1.0.2)";
-    summary = "Ideale per consultare il fascicolo in udienza con accesso immediato tramite impronta o volto, fotografare atti in cancelleria con lo Scanner documenti A4 e avere subito testo ricercabile offline sul telefono.";
+    title = "FascicoloAI versione mobile (Android v1.0.3)";
+    summary = "Ideale per consultare il fascicolo e i codici Normattiva offline in udienza con accesso immediato tramite impronta o volto, fotografare atti in cancelleria con lo Scanner documenti A4 e avere subito testo ricercabile offline sul telefono.";
     bullets = [
       "Sblocco biometrico hardware (Android Keystore BIOMETRIC_STRONG) + blocco auto dopo 2 min",
-      "Scanner documenti A4 nativo ML Kit con autoscatto, raddrizzamento e OCR offline",
-      "Aggiornamenti OTA firmati Ed25519 con barra live + Casella cifrata E2E verso il PC"
+      "Normattiva Open Data offline con multivigenza, citazioni cliccabili, indicatore Thinking IA e Scanner A4 ML Kit",
+      "Aggiornamenti OTA diretti firmati Ed25519 con barra live + Casella cifrata E2E verso il PC"
     ];
   } else {
     title = mobility === "yes"
-      ? "Desktop Unificato v1.0.3 + App Android versione mobile v1.0.2"
+      ? "Desktop Unificato v1.0.3 + App Android versione mobile v1.0.3"
       : "FascicoloAI Desktop Unificato (Windows v1.0.3)";
     summary = "La configurazione completa e pronta all'uso: un unico installer Windows con Cloud Gateway, IA Locale Offline già inclusa, Normattiva Open Data con multivigenza, trascrizione audio Whisper, citazioni cliccabili ed export Word (.docx).";
     bullets = [
       "Installer unico Windows con aggiornamenti diretti firmati Ed25519 (senza versioni intermedie) e barra live",
       "Tavolo della Difesa (10 analisi), Normattiva offline, Audio Whisper, indicatore Thinking IA ed export .docx",
       mobility === "yes"
-        ? "Sincronizzazione in 1 clic con Android v1.0.2 (sblocco biometrico + Scanner A4) via Casella E2E"
+        ? "Sincronizzazione in 1 clic con Android v1.0.3 (biometria + Normattiva offline + Scanner A4) via Casella E2E"
         : "Backup cifrati completi e per singolo fascicolo (.fascicoloai) + IA Locale Offline sempre pronta"
     ];
   }
