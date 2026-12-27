@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download — FascicoloAI Avvocato (Windows &amp; Android)</title>
+  <meta name="description" content="Scarica l'ultima versione ufficiale di FascicoloAI Avvocato per Windows (.exe) e Android versione mobile (.apk), sempre aggiornata automaticamente dal server di rilascio. Licenza gratuita su richiesta.">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
+  <link rel="icon" type="image/png" href="assets/branding/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .dl-hero {
+      background: linear-gradient(125deg, #0f1b26 0%, #1b3144 55%, #264257 100%);
+      color: #fff;
+      padding: 52px 0 46px;
+      border-bottom: 3px solid var(--gold-500);
+    }
+    .dl-hero h1 { color: #fff; font-size: clamp(1.85rem, 3.4vw, 2.55rem); margin: 10px 0 12px; }
+    .dl-hero p { color: #d8e1e8; max-width: 780px; margin: 0; font-size: 1.05rem; }
+    .dl-license-banner {
+      margin: 28px 0 10px;
+      padding: 20px 24px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, #fffdf7, #f5ecdc);
+      border: 1px solid #d4bc94;
+      border-left: 5px solid var(--gold-500);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .dl-license-banner h2 { margin: 0 0 6px; font-size: 1.2rem; color: var(--navy-900); }
+    .dl-license-banner p { margin: 0; color: var(--ink-700); font-size: 0.96rem; max-width: 720px; }
+    .dl-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin: 26px 0 34px;
+    }
+    .dl-card {
+      background: var(--cream-50);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--navy-700);
+      border-radius: var(--radius-lg);
+      padding: 28px 26px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .dl-card.win { border-top-color: var(--gold-500); }
+    .dl-card.and { border-top-color: var(--green-700); }
+    .dl-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .dl-ver-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 99px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      background: var(--gold-100);
+      color: var(--gold-600);
+      border: 1px solid #d8c29d;
+    }
+    .dl-ver-pill.ok {
+      background: var(--green-100);
+      color: var(--green-700);
+      border-color: #a9dbb8;
+    }
+    .dl-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 0.88rem;
+      color: var(--ink-500);
+      padding: 10px 14px;
+      background: var(--cream-100);
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--cream-200);
+    }
+    .dl-notes {
+      background: #fbf9f3;
+      border: 1px solid #e1d8c8;
+      border-left: 4px solid var(--gold-500);
+      border-radius: var(--radius-sm);
+      padding: 13px 15px;
+      font-size: 0.92rem;
+      color: var(--ink-700);
+      white-space: pre-wrap;
+      line-height: 1.5;
+    }
+    .dl-sha-box {
+      font-size: 0.8rem;
+      color: var(--ink-500);
+      word-break: break-all;
+      background: #f4f6f8;
+      border: 1px solid #d5dde5;
+      border-radius: var(--radius-sm);
+      padding: 9px 12px;
+    }
+    .dl-actions {
+      margin-top: auto;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      padding-top: 6px;
+    }
+    .dl-btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: #fff !important;
+      background: linear-gradient(135deg, #213f52, #2d5269);
+      border: 1px solid #162e3d;
+      box-shadow: 0 4px 12px rgba(20, 35, 48, 0.18);
+      transition: .16s;
+      cursor: pointer;
+    }
+    .dl-btn-primary:hover { transform: translateY(-1px); filter: brightness(1.07); }
+    .dl-btn-primary.gold {
+      background: linear-gradient(135deg, #9a7235, #b28a4c);
+      border-color: #7d5b28;
+    }
+    .dl-btn-primary.green {
+      background: linear-gradient(135deg, #1f6b3b, #2f8550);
+      border-color: #164f2b;
+    }
+    .dl-btn-copy {
+      padding: 9px 13px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--navy-800);
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .dl-btn-copy:hover { background: var(--cream-100); }
+    .dl-status-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.88rem;
+      color: var(--ink-500);
+      margin-top: 18px;
+    }
+    .dl-steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 10px;
+    }
+    .dl-step-card {
+      background: var(--cream-50);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .dl-step-card h3 { font-size: 1.05rem; margin-bottom: 8px; }
+    .dl-step-card p { margin: 0; font-size: 0.92rem; color: var(--ink-700); }
+    @media (max-width: 860px) {
+      .dl-grid, .dl-steps-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="index.html" class="nav-brand" aria-label="FascicoloAI Home">
+      <img src="assets/branding/FascicoloAI_Scritta_Logo_Scuro.png" alt="FascicoloAI Avvocato">
+    </a>
+    <button id="menuToggle" class="menu-toggle" type="button" aria-label="Apri menu">☰</button>
+    <nav id="navLinks" class="nav-links">
+      <a href="index.html#versioni">Ecosistema</a>
+      <a href="index.html#modalita">3 Modalità IA</a>
+      <a href="index.html#confronto">Scheda Tecnica</a>
+      <a href="index.html#strumenti">Strumenti</a>
+      <a href="index.html#sicurezza">Sicurezza</a>
+      <a href="download.html" class="nav-cta">⬇ Download</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="dl-hero">
+    <div class="container">
+      <div class="hero-eyebrow">Distribuzione Ufficiale · Collegata in tempo reale al server aggiornamenti</div>
+      <h1>Scarica FascicoloAI Avvocato</h1>
+      <p>
+        I pacchetti qui sotto puntano direttamente al medesimo server utilizzato dagli aggiornamenti automatici dell'app: ogni nuova versione pubblicata per <strong>Windows</strong> e <strong>Android <em>versione mobile</em></strong> è subito disponibile per il download con verifica crittografica <strong>Ed25519 + SHA-256</strong>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:26px">
+    <div class="container">
+      <!-- BANNER LICENZA GRATUITA -->
+      <div class="dl-license-banner">
+        <div>
+          <h2>🔑 Licenza gratuita su richiesta</h2>
+          <p>
+            Il download del software è libero (le funzioni locali, il vault cifrato AES-256-GCM, l'OCR offline, Normattiva offline e l'IA Locale GGUF su Windows funzionano subito). La <strong>licenza</strong> per attivare il <strong>Cloud Gateway</strong>, la <strong>Casella cifrata E2E PC ↔ Mobile</strong> e gli <strong>aggiornamenti automatici in-app</strong> può essere ottenuta <strong>gratuitamente</strong> scrivendo all'indirizzo <a href="mailto:simone.grisenti@inwind.it?subject=Richiesta%20licenza%20gratuita%20FascicoloAI"><strong>simone.grisenti@inwind.it</strong></a>.
+          </p>
+        </div>
+        <a class="dl-btn-primary gold" href="mailto:simone.grisenti@inwind.it?subject=Richiesta%20licenza%20gratuita%20FascicoloAI&body=Buongiorno%2C%0A%0Arichiedo%20cortesemente%20una%20licenza%20gratuita%20per%20FascicoloAI%20Avvocato.%0A%0ANome%20/%20Studio%3A%20%0ADispositivi%20(Windows%20/%20Android)%3A%20%0A%0AGrazie!">✉️ Richiedi licenza gratuita</a>
+      </div>
+
+      <div class="dl-status-bar">
+        <span id="dlFeedStatus">⏳ Verifica dell'ultima release disponibile dal server aggiornamenti…</span>
+        <button type="button" class="dl-btn-copy" onclick="loadLatestReleases()">🔄 Aggiorna elenco</button>
+      </div>
+
+      <!-- CARD DOWNLOAD LIVE -->
+      <div class="dl-grid">
+        <!-- WINDOWS -->
+        <article class="dl-card win" id="winCard">
+          <div class="dl-head">
+            <div>
+              <span class="edition-tag future">💻 Windows 10 / 11 (64-bit)</span>
+              <h2 style="margin:8px 0 0">FascicoloAI Desktop Unificato</h2>
+            </div>
+            <span id="winVer" class="dl-ver-pill">Caricamento…</span>
+          </div>
+          <p style="margin:0;color:var(--ink-700);font-size:0.95rem">
+            Installer completo <code>Setup.exe</code> con 3 modalità IA (Cloud, IA Locale Offline GGUF, Studio Server), Normattiva Open Data offline, Whisper audio offline, OCR Tesseract, citazioni cliccabili ed export Word (<code>.docx</code>).
+          </p>
+          <div id="winMeta" class="dl-meta">In attesa dei metadati dal server di rilascio…</div>
+          <div id="winNotes" class="dl-notes" style="display:none"></div>
+          <div id="winShaWrap" class="dl-sha-box" style="display:none">
+            <strong>SHA-256:</strong> <code id="winSha"></code>
+          </div>
+          <div class="dl-actions">
+            <a id="winBtn" class="dl-btn-primary gold" href="#" style="pointer-events:none;opacity:.6">⬇ Scarica Installer Windows (.exe)</a>
+            <button id="winCopyBtn" type="button" class="dl-btn-copy" style="display:none">📋 Copia SHA-256</button>
+          </div>
+        </article>
+
+        <!-- ANDROID -->
+        <article class="dl-card and" id="andCard">
+          <div class="dl-head">
+            <div>
+              <span class="edition-tag android">📱 Android 7.0+ (arm64-v8a)</span>
+              <h2 style="margin:8px 0 0">FascicoloAI <span class="mobile-italic-title" style="font-size:0.85em">versione mobile</span></h2>
+            </div>
+            <span id="andVer" class="dl-ver-pill">Caricamento…</span>
+          </div>
+          <p style="margin:0;color:var(--ink-700);font-size:0.95rem">
+            Pacchetto <code>.apk</code> Release firmato permanente con sblocco biometrico hardware (impronta/volto), Normattiva Open Data offline, indicatore Thinking IA, Scanner documenti A4 ML Kit, OCR offline e Casella cifrata E2E.
+          </p>
+          <div id="andMeta" class="dl-meta">In attesa dei metadati dal server di rilascio…</div>
+          <div id="andNotes" class="dl-notes" style="display:none"></div>
+          <div id="andShaWrap" class="dl-sha-box" style="display:none">
+            <strong>SHA-256:</strong> <code id="andSha"></code>
+          </div>
+          <div class="dl-actions">
+            <a id="andBtn" class="dl-btn-primary green" href="#" style="pointer-events:none;opacity:.6">⬇ Scarica App Android (.apk)</a>
+            <button id="andCopyBtn" type="button" class="dl-btn-copy" style="display:none">📋 Copia SHA-256</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- NOTE RAPIDE INSTALLAZIONE -->
+      <div class="section-head" style="margin-bottom:18px;text-align:left">
+        <span class="section-kicker">Installazione &amp; Aggiornamenti</span>
+        <h2>Indicazioni rapide per il primo avvio</h2>
+      </div>
+      <div class="dl-steps-grid">
+        <div class="dl-step-card">
+          <h3>💻 Installazione su Windows</h3>
+          <p>Avvia il file <code>Setup.exe</code> scaricato. Al primo avvio crea il tuo account locale protetto da password (che cifra il vault <code>AES-256-GCM</code>). Gli aggiornamenti successivi si installano direttamente dall'interno dell'app.</p>
+        </div>
+        <div class="dl-step-card">
+          <h3>📱 Installazione su Android</h3>
+          <p>Apri il file <code>.apk</code> scaricato sul telefono e consenti l'installazione dal browser se richiesto da Android. Dopo la prima installazione, tutti gli aggiornamenti futuri avvengono in-place dall'app senza perdere i fascicoli.</p>
+        </div>
+        <div class="dl-step-card">
+          <h3>🔑 Attivazione licenza gratuita</h3>
+          <p>Scrivi a <a href="mailto:simone.grisenti@inwind.it?subject=Richiesta%20licenza%20gratuita%20FascicoloAI"><strong>simone.grisenti@inwind.it</strong></a> per ricevere gratuitamente la chiave licenza, poi inseriscila in <strong>Impostazioni → Licenza</strong> (Windows) o <strong>Gestisci licenza</strong> (Android).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/branding/FascicoloAI_Scritta_Logo_Scuro.png" alt="FascicoloAI Avvocato" class="footer-logo">
+        <p class="footer-note">
+          Ecosistema digitale per la difesa penale · Area Download sincronizzata in tempo reale con il server aggiornamenti Ed25519.
+        </p>
+      </div>
+      <div class="footer-disclaimer">
+        <strong>Licenza gratuita e supporto:</strong> per richiedere gratuitamente la licenza d'uso scrivi a <a href="mailto:simone.grisenti@inwind.it?subject=Richiesta%20licenza%20gratuita%20FascicoloAI" style="color:#e5d2b0;text-decoration:underline">simone.grisenti@inwind.it</a>. Ogni pacchetto scaricato può essere verificato tramite la sua impronta crittografica <code>SHA-256</code>.
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>FascicoloAI Avvocato — Area Download Ufficiale</span>
+      <span><a href="index.html" style="color:inherit;text-decoration:underline">← Torna alla presentazione completa</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  const GATEWAY_BASE = "https://fascicoloai.ddns.net";
+
+  const toggle = document.getElementById("menuToggle");
+  const nav = document.getElementById("navLinks");
+  if (toggle && nav) {
+    toggle.addEventListener("click", () => nav.classList.toggle("open"));
+    nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => nav.classList.remove("open")));
+  }
+
+  function fmtMB(bytes) {
+    const n = Number(bytes || 0);
+    if (!n) return "N/D";
+    return (n / 1048576).toFixed(1).replace(".", ",") + " MB";
+  }
+
+  function fmtDate(iso) {
+    if (!iso) return "N/D";
+    return String(iso).slice(0, 10).split("-").reverse().join("/");
+  }
+
+  function resolveUrl(url) {
+    if (!url) return "#";
+    if (url.startsWith("http://") || url.startsWith("https://")) return url;
+    return GATEWAY_BASE + (url.startsWith("/") ? url : "/" + url);
+  }
+
+  function renderCard(prefix, item, labelExt) {
+    const verEl = document.getElementById(prefix + "Ver");
+    const metaEl = document.getElementById(prefix + "Meta");
+    const notesEl = document.getElementById(prefix + "Notes");
+    const shaWrap = document.getElementById(prefix + "ShaWrap");
+    const shaEl = document.getElementById(prefix + "Sha");
+    const btnEl = document.getElementById(prefix + "Btn");
+    const copyBtn = document.getElementById(prefix + "CopyBtn");
+
+    if (!item) {
+      verEl.textContent = "Non ancora pubblicato";
+      verEl.className = "dl-ver-pill";
+      metaEl.textContent = "Nessuna release attiva trovata su questo canale.";
+      notesEl.style.display = "none";
+      shaWrap.style.display = "none";
+      btnEl.style.pointerEvents = "none";
+      btnEl.style.opacity = ".55";
+      copyBtn.style.display = "none";
+      return;
+    }
+
+    verEl.textContent = "v" + item.version + (item.signed ? " · Ed25519 ✓" : "");
+    verEl.className = "dl-ver-pill ok";
+    metaEl.innerHTML = "";
+    const parts = [
+      "File: " + item.filename,
+      "Dimensione: " + fmtMB(item.size_bytes),
+      "Pubblicata: " + fmtDate(item.published_at)
+    ];
+    parts.forEach((txt) => {
+      const span = document.createElement("span");
+      span.textContent = txt;
+      metaEl.appendChild(span);
+    });
+
+    if (item.release_notes) {
+      notesEl.textContent = item.release_notes;
+      notesEl.style.display = "block";
+    } else {
+      notesEl.style.display = "none";
+    }
+
+    if (item.sha256) {
+      shaEl.textContent = item.sha256;
+      shaWrap.style.display = "block";
+      copyBtn.style.display = "inline-block";
+      copyBtn.onclick = () => {
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(item.sha256).then(() => {
+            copyBtn.textContent = "✓ SHA-256 copiato";
+            setTimeout(() => { copyBtn.textContent = "📋 Copia SHA-256"; }, 2000);
+          });
+        }
+      };
+    }
+
+    btnEl.href = resolveUrl(item.download_url);
+    btnEl.textContent = "⬇ Scarica v" + item.version + " (" + labelExt + ")";
+    btnEl.style.pointerEvents = "auto";
+    btnEl.style.opacity = "1";
+  }
+
+  window.loadLatestReleases = function () {
+    const st = document.getElementById("dlFeedStatus");
+    st.textContent = "⏳ Connessione al server aggiornamenti…";
+    fetch(GATEWAY_BASE + "/public/downloads/latest?_ts=" + Date.now(), { cache: "no-store" })
+      .then((r) => {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      })
+      .then((data) => {
+        if (!data || !data.ok) throw new Error((data && data.error) || "Risposta non valida");
+        renderCard("win", data.windows, ".exe");
+        renderCard("and", data.android, ".apk");
+        st.textContent = "✓ Elenco sincronizzato in tempo reale dal server aggiornamenti (" + new Date().toLocaleTimeString("it-IT") + ").";
+      })
+      .catch((err) => {
+        st.textContent = "⚠️ Server download momentaneamente non raggiungibile (" + err.message + "). Riprova tra qualche istante oppure scrivi a simone.grisenti@inwind.it.";
+        renderCard("win", null, ".exe");
+        renderCard("and", null, ".apk");
+      });
+  };
+
+  document.addEventListener("DOMContentLoaded", window.loadLatestReleases);
+})();
+</script>
+</body>
+</html>
